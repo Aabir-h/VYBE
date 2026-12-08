@@ -1,0 +1,1201 @@
+id|title|artist|album|genre|year|duration|plays|rating
+1|Love Song 1|Aabir and the North|Studio 1|Pop|1980|125|0|1
+2|Golden Highway 2|Noor Echo|Studio 2|Rock|1983|138|17|2
+3|Quiet Highway 3|Lahore Lights|Studio 3|Jazz|1986|151|34|3
+4|River Highway 4|Indus Valley|Studio 4|Classical|1989|164|51|4
+5|Paper Highway 5|Maya Rehman|Studio 5|Lo-fi|1992|177|68|5
+6|Silver Highway 6|The Blue Minar|Studio 1|Hip-Hop|1995|190|85|1
+7|Lost Highway 7|Sarmad Saeed|Studio 2|Folk|1998|203|102|2
+8|Open Highway 8|Hania Waves|Studio 3|Electronic|2001|216|119|3
+9|Winter Highway 9|Karachi Night Bus|Studio 4|Qawwali|2004|229|136|4
+10|Neon Highway 10|Folk of Margalla|Studio 5|Ghazal|2007|242|153|5
+11|Slow Highway 11|Zephyr Khan|Studio 1|Punjabi Pop|2010|255|170|1
+12|Bright Highway 12|Amber Jazz Trio|Studio 2|Indie|2013|268|187|2
+13|Hidden Highway 13|Ravi Street Band|Studio 3|Pop|2016|281|204|3
+14|Last Highway 14|Meher Latif|Studio 4|Rock|2019|294|221|4
+15|Soft Highway 15|Atlas Qawwal|Studio 5|Jazz|2022|307|238|5
+16|Wild Highway 16|Neon Lahore|Studio 1|Classical|2025|320|255|1
+17|Northern Highway 17|Desert Radio|Studio 2|Lo-fi|1982|333|272|2
+18|Love Song 18|Pearl and Pine|Studio 3|Hip-Hop|1985|346|289|3
+19|Crimson Highway 19|Omar Farid|Studio 4|Folk|1988|359|306|4
+20|Little Highway 20|Sitar Circuit|Studio 5|Electronic|1991|132|323|5
+21|Blue Highway 21|Yellow Cab Poets|Studio 1|Qawwali|1994|145|340|1
+22|Distant Highway 22|Mina Dar|Studio 2|Ghazal|1997|158|7|2
+23|Warm Highway 23|Copper Lions|Studio 3|Punjabi Pop|2000|171|24|3
+24|Fading Highway 24|Highrise Hymns|Studio 4|Indie|2003|184|41|4
+25|Midnight Letter 25|Aabir and the North|Studio 5|Pop|2006|197|58|5
+26|Golden Letter 26|Noor Echo|Studio 1|Rock|2009|210|75|1
+27|Quiet Letter 27|Lahore Lights|Studio 2|Jazz|2012|223|92|2
+28|River Letter 28|Indus Valley|Studio 3|Classical|2015|236|109|3
+29|Paper Letter 29|Maya Rehman|Studio 4|Lo-fi|2018|249|126|4
+30|Silver Letter 30|The Blue Minar|Studio 5|Hip-Hop|2021|262|143|5
+31|Lost Letter 31|Sarmad Saeed|Studio 1|Folk|2024|275|160|1
+32|Open Letter 32|Hania Waves|Studio 2|Electronic|1981|288|177|2
+33|Winter Letter 33|Karachi Night Bus|Studio 3|Qawwali|1984|301|194|3
+34|Neon Letter 34|Folk of Margalla|Studio 4|Ghazal|1987|314|211|4
+35|Love Song 35|Zephyr Khan|Studio 5|Punjabi Pop|1990|327|228|5
+36|Bright Letter 36|Amber Jazz Trio|Studio 1|Indie|1993|340|245|1
+37|Hidden Letter 37|Ravi Street Band|Studio 2|Pop|1996|353|262|2
+38|Last Letter 38|Meher Latif|Studio 3|Rock|1999|126|279|3
+39|Soft Letter 39|Atlas Qawwal|Studio 4|Jazz|2002|139|296|4
+40|Wild Letter 40|Neon Lahore|Studio 5|Classical|2005|152|313|5
+41|Northern Letter 41|Desert Radio|Studio 1|Lo-fi|2008|165|330|1
+42|Empty Letter 42|Pearl and Pine|Studio 2|Hip-Hop|2011|178|347|2
+43|Crimson Letter 43|Omar Farid|Studio 3|Folk|2014|191|14|3
+44|Little Letter 44|Sitar Circuit|Studio 4|Electronic|2017|204|31|4
+45|Blue Letter 45|Yellow Cab Poets|Studio 5|Qawwali|2020|217|48|5
+46|Distant Letter 46|Mina Dar|Studio 1|Ghazal|2023|230|65|1
+47|Warm Letter 47|Copper Lions|Studio 2|Punjabi Pop|1980|243|82|2
+48|Fading Letter 48|Highrise Hymns|Studio 3|Indie|1983|256|99|3
+49|Midnight Garden 49|Aabir and the North|Studio 4|Pop|1986|269|116|4
+50|Golden Garden 50|Noor Echo|Studio 5|Rock|1989|282|133|5
+51|Quiet Garden 51|Lahore Lights|Studio 1|Jazz|1992|295|150|1
+52|Love Song 52|Indus Valley|Studio 2|Classical|1995|308|167|2
+53|Paper Garden 53|Maya Rehman|Studio 3|Lo-fi|1998|321|184|3
+54|Silver Garden 54|The Blue Minar|Studio 4|Hip-Hop|2001|334|201|4
+55|Lost Garden 55|Sarmad Saeed|Studio 5|Folk|2004|347|218|5
+56|Open Garden 56|Hania Waves|Studio 1|Electronic|2007|360|235|1
+57|Winter Garden 57|Karachi Night Bus|Studio 2|Qawwali|2010|133|252|2
+58|Neon Garden 58|Folk of Margalla|Studio 3|Ghazal|2013|146|269|3
+59|Slow Garden 59|Zephyr Khan|Studio 4|Punjabi Pop|2016|159|286|4
+60|Bright Garden 60|Amber Jazz Trio|Studio 5|Indie|2019|172|303|5
+61|Hidden Garden 61|Ravi Street Band|Studio 1|Pop|2022|185|320|1
+62|Last Garden 62|Meher Latif|Studio 2|Rock|2025|198|337|2
+63|Soft Garden 63|Atlas Qawwal|Studio 3|Jazz|1982|211|4|3
+64|Wild Garden 64|Neon Lahore|Studio 4|Classical|1985|224|21|4
+65|Northern Garden 65|Desert Radio|Studio 5|Lo-fi|1988|237|38|5
+66|Empty Garden 66|Pearl and Pine|Studio 1|Hip-Hop|1991|250|55|1
+67|Crimson Garden 67|Omar Farid|Studio 2|Folk|1994|263|72|2
+68|Little Garden 68|Sitar Circuit|Studio 3|Electronic|1997|276|89|3
+69|Love Song 69|Yellow Cab Poets|Studio 4|Qawwali|2000|289|106|4
+70|Distant Garden 70|Mina Dar|Studio 5|Ghazal|2003|302|123|5
+71|Warm Garden 71|Copper Lions|Studio 1|Punjabi Pop|2006|315|140|1
+72|Fading Garden 72|Highrise Hymns|Studio 2|Indie|2009|328|157|2
+73|Midnight Station 73|Aabir and the North|Studio 3|Pop|2012|341|174|3
+74|Golden Station 74|Noor Echo|Studio 4|Rock|2015|354|191|4
+75|Quiet Station 75|Lahore Lights|Studio 5|Jazz|2018|127|208|5
+76|River Station 76|Indus Valley|Studio 1|Classical|2021|140|225|1
+77|Paper Station 77|Maya Rehman|Studio 2|Lo-fi|2024|153|242|2
+78|Silver Station 78|The Blue Minar|Studio 3|Hip-Hop|1981|166|259|3
+79|Lost Station 79|Sarmad Saeed|Studio 4|Folk|1984|179|276|4
+80|Open Station 80|Hania Waves|Studio 5|Electronic|1987|192|293|5
+81|Winter Station 81|Karachi Night Bus|Studio 1|Qawwali|1990|205|310|1
+82|Neon Station 82|Folk of Margalla|Studio 2|Ghazal|1993|218|327|2
+83|Slow Station 83|Zephyr Khan|Studio 3|Punjabi Pop|1996|231|344|3
+84|Bright Station 84|Amber Jazz Trio|Studio 4|Indie|1999|244|11|4
+85|Hidden Station 85|Ravi Street Band|Studio 5|Pop|2002|257|28|5
+86|Love Song 86|Meher Latif|Studio 1|Rock|2005|270|45|1
+87|Soft Station 87|Atlas Qawwal|Studio 2|Jazz|2008|283|62|2
+88|Wild Station 88|Neon Lahore|Studio 3|Classical|2011|296|79|3
+89|Northern Station 89|Desert Radio|Studio 4|Lo-fi|2014|309|96|4
+90|Empty Station 90|Pearl and Pine|Studio 5|Hip-Hop|2017|322|113|5
+91|Crimson Station 91|Omar Farid|Studio 1|Folk|2020|335|130|1
+92|Little Station 92|Sitar Circuit|Studio 2|Electronic|2023|348|147|2
+93|Blue Station 93|Yellow Cab Poets|Studio 3|Qawwali|1980|361|164|3
+94|Distant Station 94|Mina Dar|Studio 4|Ghazal|1983|134|181|4
+95|Warm Station 95|Copper Lions|Studio 5|Punjabi Pop|1986|147|198|5
+96|Fading Station 96|Highrise Hymns|Studio 1|Indie|1989|160|215|1
+97|Midnight Window 97|Aabir and the North|Studio 2|Pop|1992|173|232|2
+98|Golden Window 98|Noor Echo|Studio 3|Rock|1995|186|249|3
+99|Quiet Window 99|Lahore Lights|Studio 4|Jazz|1998|199|266|4
+100|River Window 100|Indus Valley|Studio 5|Classical|2001|212|283|5
+101|Paper Window 101|Maya Rehman|Studio 1|Lo-fi|2004|225|300|1
+102|Silver Window 102|The Blue Minar|Studio 2|Hip-Hop|2007|238|317|2
+103|Love Song 103|Sarmad Saeed|Studio 3|Folk|2010|251|334|3
+104|Open Window 104|Hania Waves|Studio 4|Electronic|2013|264|1|4
+105|Winter Window 105|Karachi Night Bus|Studio 5|Qawwali|2016|277|18|5
+106|Neon Window 106|Folk of Margalla|Studio 1|Ghazal|2019|290|35|1
+107|Slow Window 107|Zephyr Khan|Studio 2|Punjabi Pop|2022|303|52|2
+108|Bright Window 108|Amber Jazz Trio|Studio 3|Indie|2025|316|69|3
+109|Hidden Window 109|Ravi Street Band|Studio 4|Pop|1982|329|86|4
+110|Last Window 110|Meher Latif|Studio 5|Rock|1985|342|103|5
+111|Soft Window 111|Atlas Qawwal|Studio 1|Jazz|1988|355|120|1
+112|Wild Window 112|Neon Lahore|Studio 2|Classical|1991|128|137|2
+113|Northern Window 113|Desert Radio|Studio 3|Lo-fi|1994|141|154|3
+114|Empty Window 114|Pearl and Pine|Studio 4|Hip-Hop|1997|154|171|4
+115|Crimson Window 115|Omar Farid|Studio 5|Folk|2000|167|188|5
+116|Little Window 116|Sitar Circuit|Studio 1|Electronic|2003|180|205|1
+117|Blue Window 117|Yellow Cab Poets|Studio 2|Qawwali|2006|193|222|2
+118|Distant Window 118|Mina Dar|Studio 3|Ghazal|2009|206|239|3
+119|Warm Window 119|Copper Lions|Studio 4|Punjabi Pop|2012|219|256|4
+120|Love Song 120|Highrise Hymns|Studio 5|Indie|2015|232|273|5
+121|Midnight Monsoon 121|Aabir and the North|Studio 1|Pop|2018|245|290|1
+122|Golden Monsoon 122|Noor Echo|Studio 2|Rock|2021|258|307|2
+123|Quiet Monsoon 123|Lahore Lights|Studio 3|Jazz|2024|271|324|3
+124|River Monsoon 124|Indus Valley|Studio 4|Classical|1981|284|341|4
+125|Paper Monsoon 125|Maya Rehman|Studio 5|Lo-fi|1984|297|8|5
+126|Silver Monsoon 126|The Blue Minar|Studio 1|Hip-Hop|1987|310|25|1
+127|Lost Monsoon 127|Sarmad Saeed|Studio 2|Folk|1990|323|42|2
+128|Open Monsoon 128|Hania Waves|Studio 3|Electronic|1993|336|59|3
+129|Winter Monsoon 129|Karachi Night Bus|Studio 4|Qawwali|1996|349|76|4
+130|Neon Monsoon 130|Folk of Margalla|Studio 5|Ghazal|1999|362|93|5
+131|Slow Monsoon 131|Zephyr Khan|Studio 1|Punjabi Pop|2002|135|110|1
+132|Bright Monsoon 132|Amber Jazz Trio|Studio 2|Indie|2005|148|127|2
+133|Hidden Monsoon 133|Ravi Street Band|Studio 3|Pop|2008|161|144|3
+134|Last Monsoon 134|Meher Latif|Studio 4|Rock|2011|174|161|4
+135|Soft Monsoon 135|Atlas Qawwal|Studio 5|Jazz|2014|187|178|5
+136|Wild Monsoon 136|Neon Lahore|Studio 1|Classical|2017|200|195|1
+137|Love Song 137|Desert Radio|Studio 2|Lo-fi|2020|213|212|2
+138|Empty Monsoon 138|Pearl and Pine|Studio 3|Hip-Hop|2023|226|229|3
+139|Crimson Monsoon 139|Omar Farid|Studio 4|Folk|1980|239|246|4
+140|Little Monsoon 140|Sitar Circuit|Studio 5|Electronic|1983|252|263|5
+141|Blue Monsoon 141|Yellow Cab Poets|Studio 1|Qawwali|1986|265|280|1
+142|Distant Monsoon 142|Mina Dar|Studio 2|Ghazal|1989|278|297|2
+143|Warm Monsoon 143|Copper Lions|Studio 3|Punjabi Pop|1992|291|314|3
+144|Fading Monsoon 144|Highrise Hymns|Studio 4|Indie|1995|304|331|4
+145|Midnight Lantern 145|Aabir and the North|Studio 5|Pop|1998|317|348|5
+146|Golden Lantern 146|Noor Echo|Studio 1|Rock|2001|330|15|1
+147|Quiet Lantern 147|Lahore Lights|Studio 2|Jazz|2004|343|32|2
+148|River Lantern 148|Indus Valley|Studio 3|Classical|2007|356|49|3
+149|Paper Lantern 149|Maya Rehman|Studio 4|Lo-fi|2010|129|66|4
+150|Silver Lantern 150|The Blue Minar|Studio 5|Hip-Hop|2013|142|83|5
+151|Lost Lantern 151|Sarmad Saeed|Studio 1|Folk|2016|155|100|1
+152|Open Lantern 152|Hania Waves|Studio 2|Electronic|2019|168|117|2
+153|Winter Lantern 153|Karachi Night Bus|Studio 3|Qawwali|2022|181|134|3
+154|Love Song 154|Folk of Margalla|Studio 4|Ghazal|2025|194|151|4
+155|Slow Lantern 155|Zephyr Khan|Studio 5|Punjabi Pop|1982|207|168|5
+156|Bright Lantern 156|Amber Jazz Trio|Studio 1|Indie|1985|220|185|1
+157|Hidden Lantern 157|Ravi Street Band|Studio 2|Pop|1988|233|202|2
+158|Last Lantern 158|Meher Latif|Studio 3|Rock|1991|246|219|3
+159|Soft Lantern 159|Atlas Qawwal|Studio 4|Jazz|1994|259|236|4
+160|Wild Lantern 160|Neon Lahore|Studio 5|Classical|1997|272|253|5
+161|Northern Lantern 161|Desert Radio|Studio 1|Lo-fi|2000|285|270|1
+162|Empty Lantern 162|Pearl and Pine|Studio 2|Hip-Hop|2003|298|287|2
+163|Crimson Lantern 163|Omar Farid|Studio 3|Folk|2006|311|304|3
+164|Little Lantern 164|Sitar Circuit|Studio 4|Electronic|2009|324|321|4
+165|Blue Lantern 165|Yellow Cab Poets|Studio 5|Qawwali|2012|337|338|5
+166|Distant Lantern 166|Mina Dar|Studio 1|Ghazal|2015|350|5|1
+167|Warm Lantern 167|Copper Lions|Studio 2|Punjabi Pop|2018|363|22|2
+168|Fading Lantern 168|Highrise Hymns|Studio 3|Indie|2021|136|39|3
+169|Midnight Market 169|Aabir and the North|Studio 4|Pop|2024|149|56|4
+170|Golden Market 170|Noor Echo|Studio 5|Rock|1981|162|73|5
+171|Love Song 171|Lahore Lights|Studio 1|Jazz|1984|175|90|1
+172|River Market 172|Indus Valley|Studio 2|Classical|1987|188|107|2
+173|Paper Market 173|Maya Rehman|Studio 3|Lo-fi|1990|201|124|3
+174|Silver Market 174|The Blue Minar|Studio 4|Hip-Hop|1993|214|141|4
+175|Lost Market 175|Sarmad Saeed|Studio 5|Folk|1996|227|158|5
+176|Open Market 176|Hania Waves|Studio 1|Electronic|1999|240|175|1
+177|Winter Market 177|Karachi Night Bus|Studio 2|Qawwali|2002|253|192|2
+178|Neon Market 178|Folk of Margalla|Studio 3|Ghazal|2005|266|209|3
+179|Slow Market 179|Zephyr Khan|Studio 4|Punjabi Pop|2008|279|226|4
+180|Bright Market 180|Amber Jazz Trio|Studio 5|Indie|2011|292|243|5
+181|Hidden Market 181|Ravi Street Band|Studio 1|Pop|2014|305|260|1
+182|Last Market 182|Meher Latif|Studio 2|Rock|2017|318|277|2
+183|Soft Market 183|Atlas Qawwal|Studio 3|Jazz|2020|331|294|3
+184|Wild Market 184|Neon Lahore|Studio 4|Classical|2023|344|311|4
+185|Northern Market 185|Desert Radio|Studio 5|Lo-fi|1980|357|328|5
+186|Empty Market 186|Pearl and Pine|Studio 1|Hip-Hop|1983|130|345|1
+187|Crimson Market 187|Omar Farid|Studio 2|Folk|1986|143|12|2
+188|Love Song 188|Sitar Circuit|Studio 3|Electronic|1989|156|29|3
+189|Blue Market 189|Yellow Cab Poets|Studio 4|Qawwali|1992|169|46|4
+190|Distant Market 190|Mina Dar|Studio 5|Ghazal|1995|182|63|5
+191|Warm Market 191|Copper Lions|Studio 1|Punjabi Pop|1998|195|80|1
+192|Fading Market 192|Highrise Hymns|Studio 2|Indie|2001|208|97|2
+193|Midnight Echo 193|Aabir and the North|Studio 3|Pop|2004|221|114|3
+194|Golden Echo 194|Noor Echo|Studio 4|Rock|2007|234|131|4
+195|Quiet Echo 195|Lahore Lights|Studio 5|Jazz|2010|247|148|5
+196|River Echo 196|Indus Valley|Studio 1|Classical|2013|260|165|1
+197|Paper Echo 197|Maya Rehman|Studio 2|Lo-fi|2016|273|182|2
+198|Silver Echo 198|The Blue Minar|Studio 3|Hip-Hop|2019|286|199|3
+199|Lost Echo 199|Sarmad Saeed|Studio 4|Folk|2022|299|216|4
+200|Open Echo 200|Hania Waves|Studio 5|Electronic|2025|312|233|5
+201|Winter Echo 201|Karachi Night Bus|Studio 1|Qawwali|1982|325|250|1
+202|Neon Echo 202|Folk of Margalla|Studio 2|Ghazal|1985|338|267|2
+203|Slow Echo 203|Zephyr Khan|Studio 3|Punjabi Pop|1988|351|284|3
+204|Bright Echo 204|Amber Jazz Trio|Studio 4|Indie|1991|364|301|4
+205|Love Song 205|Ravi Street Band|Studio 5|Pop|1994|137|318|5
+206|Last Echo 206|Meher Latif|Studio 1|Rock|1997|150|335|1
+207|Soft Echo 207|Atlas Qawwal|Studio 2|Jazz|2000|163|2|2
+208|Wild Echo 208|Neon Lahore|Studio 3|Classical|2003|176|19|3
+209|Northern Echo 209|Desert Radio|Studio 4|Lo-fi|2006|189|36|4
+210|Empty Echo 210|Pearl and Pine|Studio 5|Hip-Hop|2009|202|53|5
+211|Crimson Echo 211|Omar Farid|Studio 1|Folk|2012|215|70|1
+212|Little Echo 212|Sitar Circuit|Studio 2|Electronic|2015|228|87|2
+213|Blue Echo 213|Yellow Cab Poets|Studio 3|Qawwali|2018|241|104|3
+214|Distant Echo 214|Mina Dar|Studio 4|Ghazal|2021|254|121|4
+215|Warm Echo 215|Copper Lions|Studio 5|Punjabi Pop|2024|267|138|5
+216|Fading Echo 216|Highrise Hymns|Studio 1|Indie|1981|280|155|1
+217|Midnight Boulevard 217|Aabir and the North|Studio 2|Pop|1984|293|172|2
+218|Golden Boulevard 218|Noor Echo|Studio 3|Rock|1987|306|189|3
+219|Quiet Boulevard 219|Lahore Lights|Studio 4|Jazz|1990|319|206|4
+220|River Boulevard 220|Indus Valley|Studio 5|Classical|1993|332|223|5
+221|Paper Boulevard 221|Maya Rehman|Studio 1|Lo-fi|1996|345|240|1
+222|Love Song 222|The Blue Minar|Studio 2|Hip-Hop|1999|358|257|2
+223|Lost Boulevard 223|Sarmad Saeed|Studio 3|Folk|2002|131|274|3
+224|Open Boulevard 224|Hania Waves|Studio 4|Electronic|2005|144|291|4
+225|Winter Boulevard 225|Karachi Night Bus|Studio 5|Qawwali|2008|157|308|5
+226|Neon Boulevard 226|Folk of Margalla|Studio 1|Ghazal|2011|170|325|1
+227|Slow Boulevard 227|Zephyr Khan|Studio 2|Punjabi Pop|2014|183|342|2
+228|Bright Boulevard 228|Amber Jazz Trio|Studio 3|Indie|2017|196|9|3
+229|Hidden Boulevard 229|Ravi Street Band|Studio 4|Pop|2020|209|26|4
+230|Last Boulevard 230|Meher Latif|Studio 5|Rock|2023|222|43|5
+231|Soft Boulevard 231|Atlas Qawwal|Studio 1|Jazz|1980|235|60|1
+232|Wild Boulevard 232|Neon Lahore|Studio 2|Classical|1983|248|77|2
+233|Northern Boulevard 233|Desert Radio|Studio 3|Lo-fi|1986|261|94|3
+234|Empty Boulevard 234|Pearl and Pine|Studio 4|Hip-Hop|1989|274|111|4
+235|Crimson Boulevard 235|Omar Farid|Studio 5|Folk|1992|287|128|5
+236|Little Boulevard 236|Sitar Circuit|Studio 1|Electronic|1995|300|145|1
+237|Blue Boulevard 237|Yellow Cab Poets|Studio 2|Qawwali|1998|313|162|2
+238|Distant Boulevard 238|Mina Dar|Studio 3|Ghazal|2001|326|179|3
+239|Love Song 239|Copper Lions|Studio 4|Punjabi Pop|2004|339|196|4
+240|Fading Boulevard 240|Highrise Hymns|Studio 5|Indie|2007|352|213|5
+241|Midnight Prayer 241|Aabir and the North|Studio 1|Pop|2010|125|230|1
+242|Golden Prayer 242|Noor Echo|Studio 2|Rock|2013|138|247|2
+243|Quiet Prayer 243|Lahore Lights|Studio 3|Jazz|2016|151|264|3
+244|River Prayer 244|Indus Valley|Studio 4|Classical|2019|164|281|4
+245|Paper Prayer 245|Maya Rehman|Studio 5|Lo-fi|2022|177|298|5
+246|Silver Prayer 246|The Blue Minar|Studio 1|Hip-Hop|2025|190|315|1
+247|Lost Prayer 247|Sarmad Saeed|Studio 2|Folk|1982|203|332|2
+248|Open Prayer 248|Hania Waves|Studio 3|Electronic|1985|216|349|3
+249|Winter Prayer 249|Karachi Night Bus|Studio 4|Qawwali|1988|229|16|4
+250|Neon Prayer 250|Folk of Margalla|Studio 5|Ghazal|1991|242|33|5
+251|Slow Prayer 251|Zephyr Khan|Studio 1|Punjabi Pop|1994|255|50|1
+252|Bright Prayer 252|Amber Jazz Trio|Studio 2|Indie|1997|268|67|2
+253|Hidden Prayer 253|Ravi Street Band|Studio 3|Pop|2000|281|84|3
+254|Last Prayer 254|Meher Latif|Studio 4|Rock|2003|294|101|4
+255|Soft Prayer 255|Atlas Qawwal|Studio 5|Jazz|2006|307|118|5
+256|Love Song 256|Neon Lahore|Studio 1|Classical|2009|320|135|1
+257|Northern Prayer 257|Desert Radio|Studio 2|Lo-fi|2012|333|152|2
+258|Empty Prayer 258|Pearl and Pine|Studio 3|Hip-Hop|2015|346|169|3
+259|Crimson Prayer 259|Omar Farid|Studio 4|Folk|2018|359|186|4
+260|Little Prayer 260|Sitar Circuit|Studio 5|Electronic|2021|132|203|5
+261|Blue Prayer 261|Yellow Cab Poets|Studio 1|Qawwali|2024|145|220|1
+262|Distant Prayer 262|Mina Dar|Studio 2|Ghazal|1981|158|237|2
+263|Warm Prayer 263|Copper Lions|Studio 3|Punjabi Pop|1984|171|254|3
+264|Fading Prayer 264|Highrise Hymns|Studio 4|Indie|1987|184|271|4
+265|Midnight Cassette 265|Aabir and the North|Studio 5|Pop|1990|197|288|5
+266|Golden Cassette 266|Noor Echo|Studio 1|Rock|1993|210|305|1
+267|Quiet Cassette 267|Lahore Lights|Studio 2|Jazz|1996|223|322|2
+268|River Cassette 268|Indus Valley|Studio 3|Classical|1999|236|339|3
+269|Paper Cassette 269|Maya Rehman|Studio 4|Lo-fi|2002|249|6|4
+270|Silver Cassette 270|The Blue Minar|Studio 5|Hip-Hop|2005|262|23|5
+271|Lost Cassette 271|Sarmad Saeed|Studio 1|Folk|2008|275|40|1
+272|Open Cassette 272|Hania Waves|Studio 2|Electronic|2011|288|57|2
+273|Love Song 273|Karachi Night Bus|Studio 3|Qawwali|2014|301|74|3
+274|Neon Cassette 274|Folk of Margalla|Studio 4|Ghazal|2017|314|91|4
+275|Slow Cassette 275|Zephyr Khan|Studio 5|Punjabi Pop|2020|327|108|5
+276|Bright Cassette 276|Amber Jazz Trio|Studio 1|Indie|2023|340|125|1
+277|Hidden Cassette 277|Ravi Street Band|Studio 2|Pop|1980|353|142|2
+278|Last Cassette 278|Meher Latif|Studio 3|Rock|1983|126|159|3
+279|Soft Cassette 279|Atlas Qawwal|Studio 4|Jazz|1986|139|176|4
+280|Wild Cassette 280|Neon Lahore|Studio 5|Classical|1989|152|193|5
+281|Northern Cassette 281|Desert Radio|Studio 1|Lo-fi|1992|165|210|1
+282|Empty Cassette 282|Pearl and Pine|Studio 2|Hip-Hop|1995|178|227|2
+283|Crimson Cassette 283|Omar Farid|Studio 3|Folk|1998|191|244|3
+284|Little Cassette 284|Sitar Circuit|Studio 4|Electronic|2001|204|261|4
+285|Blue Cassette 285|Yellow Cab Poets|Studio 5|Qawwali|2004|217|278|5
+286|Distant Cassette 286|Mina Dar|Studio 1|Ghazal|2007|230|295|1
+287|Warm Cassette 287|Copper Lions|Studio 2|Punjabi Pop|2010|243|312|2
+288|Fading Cassette 288|Highrise Hymns|Studio 3|Indie|2013|256|329|3
+289|Midnight Skyline 289|Aabir and the North|Studio 4|Pop|2016|269|346|4
+290|Love Song 290|Noor Echo|Studio 5|Rock|2019|282|13|5
+291|Quiet Skyline 291|Lahore Lights|Studio 1|Jazz|2022|295|30|1
+292|River Skyline 292|Indus Valley|Studio 2|Classical|2025|308|47|2
+293|Paper Skyline 293|Maya Rehman|Studio 3|Lo-fi|1982|321|64|3
+294|Silver Skyline 294|The Blue Minar|Studio 4|Hip-Hop|1985|334|81|4
+295|Lost Skyline 295|Sarmad Saeed|Studio 5|Folk|1988|347|98|5
+296|Open Skyline 296|Hania Waves|Studio 1|Electronic|1991|360|115|1
+297|Winter Skyline 297|Karachi Night Bus|Studio 2|Qawwali|1994|133|132|2
+298|Neon Skyline 298|Folk of Margalla|Studio 3|Ghazal|1997|146|149|3
+299|Slow Skyline 299|Zephyr Khan|Studio 4|Punjabi Pop|2000|159|166|4
+300|Bright Skyline 300|Amber Jazz Trio|Studio 5|Indie|2003|172|183|5
+301|Hidden Skyline 301|Ravi Street Band|Studio 1|Pop|2006|185|200|1
+302|Last Skyline 302|Meher Latif|Studio 2|Rock|2009|198|217|2
+303|Soft Skyline 303|Atlas Qawwal|Studio 3|Jazz|2012|211|234|3
+304|Wild Skyline 304|Neon Lahore|Studio 4|Classical|2015|224|251|4
+305|Northern Skyline 305|Desert Radio|Studio 5|Lo-fi|2018|237|268|5
+306|Empty Skyline 306|Pearl and Pine|Studio 1|Hip-Hop|2021|250|285|1
+307|Love Song 307|Omar Farid|Studio 2|Folk|2024|263|302|2
+308|Little Skyline 308|Sitar Circuit|Studio 3|Electronic|1981|276|319|3
+309|Blue Skyline 309|Yellow Cab Poets|Studio 4|Qawwali|1984|289|336|4
+310|Distant Skyline 310|Mina Dar|Studio 5|Ghazal|1987|302|3|5
+311|Warm Skyline 311|Copper Lions|Studio 1|Punjabi Pop|1990|315|20|1
+312|Fading Skyline 312|Highrise Hymns|Studio 2|Indie|1993|328|37|2
+313|Midnight Harbor 313|Aabir and the North|Studio 3|Pop|1996|341|54|3
+314|Golden Harbor 314|Noor Echo|Studio 4|Rock|1999|354|71|4
+315|Quiet Harbor 315|Lahore Lights|Studio 5|Jazz|2002|127|88|5
+316|River Harbor 316|Indus Valley|Studio 1|Classical|2005|140|105|1
+317|Paper Harbor 317|Maya Rehman|Studio 2|Lo-fi|2008|153|122|2
+318|Silver Harbor 318|The Blue Minar|Studio 3|Hip-Hop|2011|166|139|3
+319|Lost Harbor 319|Sarmad Saeed|Studio 4|Folk|2014|179|156|4
+320|Open Harbor 320|Hania Waves|Studio 5|Electronic|2017|192|173|5
+321|Winter Harbor 321|Karachi Night Bus|Studio 1|Qawwali|2020|205|190|1
+322|Neon Harbor 322|Folk of Margalla|Studio 2|Ghazal|2023|218|207|2
+323|Slow Harbor 323|Zephyr Khan|Studio 3|Punjabi Pop|1980|231|224|3
+324|Love Song 324|Amber Jazz Trio|Studio 4|Indie|1983|244|241|4
+325|Hidden Harbor 325|Ravi Street Band|Studio 5|Pop|1986|257|258|5
+326|Last Harbor 326|Meher Latif|Studio 1|Rock|1989|270|275|1
+327|Soft Harbor 327|Atlas Qawwal|Studio 2|Jazz|1992|283|292|2
+328|Wild Harbor 328|Neon Lahore|Studio 3|Classical|1995|296|309|3
+329|Northern Harbor 329|Desert Radio|Studio 4|Lo-fi|1998|309|326|4
+330|Empty Harbor 330|Pearl and Pine|Studio 5|Hip-Hop|2001|322|343|5
+331|Crimson Harbor 331|Omar Farid|Studio 1|Folk|2004|335|10|1
+332|Little Harbor 332|Sitar Circuit|Studio 2|Electronic|2007|348|27|2
+333|Blue Harbor 333|Yellow Cab Poets|Studio 3|Qawwali|2010|361|44|3
+334|Distant Harbor 334|Mina Dar|Studio 4|Ghazal|2013|134|61|4
+335|Warm Harbor 335|Copper Lions|Studio 5|Punjabi Pop|2016|147|78|5
+336|Fading Harbor 336|Highrise Hymns|Studio 1|Indie|2019|160|95|1
+337|Midnight Courtyard 337|Aabir and the North|Studio 2|Pop|2022|173|112|2
+338|Golden Courtyard 338|Noor Echo|Studio 3|Rock|2025|186|129|3
+339|Quiet Courtyard 339|Lahore Lights|Studio 4|Jazz|1982|199|146|4
+340|River Courtyard 340|Indus Valley|Studio 5|Classical|1985|212|163|5
+341|Love Song 341|Maya Rehman|Studio 1|Lo-fi|1988|225|180|1
+342|Silver Courtyard 342|The Blue Minar|Studio 2|Hip-Hop|1991|238|197|2
+343|Lost Courtyard 343|Sarmad Saeed|Studio 3|Folk|1994|251|214|3
+344|Open Courtyard 344|Hania Waves|Studio 4|Electronic|1997|264|231|4
+345|Winter Courtyard 345|Karachi Night Bus|Studio 5|Qawwali|2000|277|248|5
+346|Neon Courtyard 346|Folk of Margalla|Studio 1|Ghazal|2003|290|265|1
+347|Slow Courtyard 347|Zephyr Khan|Studio 2|Punjabi Pop|2006|303|282|2
+348|Bright Courtyard 348|Amber Jazz Trio|Studio 3|Indie|2009|316|299|3
+349|Hidden Courtyard 349|Ravi Street Band|Studio 4|Pop|2012|329|316|4
+350|Last Courtyard 350|Meher Latif|Studio 5|Rock|2015|342|333|5
+351|Soft Courtyard 351|Atlas Qawwal|Studio 1|Jazz|2018|355|0|1
+352|Wild Courtyard 352|Neon Lahore|Studio 2|Classical|2021|128|17|2
+353|Northern Courtyard 353|Desert Radio|Studio 3|Lo-fi|2024|141|34|3
+354|Empty Courtyard 354|Pearl and Pine|Studio 4|Hip-Hop|1981|154|51|4
+355|Crimson Courtyard 355|Omar Farid|Studio 5|Folk|1984|167|68|5
+356|Little Courtyard 356|Sitar Circuit|Studio 1|Electronic|1987|180|85|1
+357|Blue Courtyard 357|Yellow Cab Poets|Studio 2|Qawwali|1990|193|102|2
+358|Love Song 358|Mina Dar|Studio 3|Ghazal|1993|206|119|3
+359|Warm Courtyard 359|Copper Lions|Studio 4|Punjabi Pop|1996|219|136|4
+360|Fading Courtyard 360|Highrise Hymns|Studio 5|Indie|1999|232|153|5
+361|Midnight Radio 361|Aabir and the North|Studio 1|Pop|2002|245|170|1
+362|Golden Radio 362|Noor Echo|Studio 2|Rock|2005|258|187|2
+363|Quiet Radio 363|Lahore Lights|Studio 3|Jazz|2008|271|204|3
+364|River Radio 364|Indus Valley|Studio 4|Classical|2011|284|221|4
+365|Paper Radio 365|Maya Rehman|Studio 5|Lo-fi|2014|297|238|5
+366|Silver Radio 366|The Blue Minar|Studio 1|Hip-Hop|2017|310|255|1
+367|Lost Radio 367|Sarmad Saeed|Studio 2|Folk|2020|323|272|2
+368|Open Radio 368|Hania Waves|Studio 3|Electronic|2023|336|289|3
+369|Winter Radio 369|Karachi Night Bus|Studio 4|Qawwali|1980|349|306|4
+370|Neon Radio 370|Folk of Margalla|Studio 5|Ghazal|1983|362|323|5
+371|Slow Radio 371|Zephyr Khan|Studio 1|Punjabi Pop|1986|135|340|1
+372|Bright Radio 372|Amber Jazz Trio|Studio 2|Indie|1989|148|7|2
+373|Hidden Radio 373|Ravi Street Band|Studio 3|Pop|1992|161|24|3
+374|Last Radio 374|Meher Latif|Studio 4|Rock|1995|174|41|4
+375|Love Song 375|Atlas Qawwal|Studio 5|Jazz|1998|187|58|5
+376|Wild Radio 376|Neon Lahore|Studio 1|Classical|2001|200|75|1
+377|Northern Radio 377|Desert Radio|Studio 2|Lo-fi|2004|213|92|2
+378|Empty Radio 378|Pearl and Pine|Studio 3|Hip-Hop|2007|226|109|3
+379|Crimson Radio 379|Omar Farid|Studio 4|Folk|2010|239|126|4
+380|Little Radio 380|Sitar Circuit|Studio 5|Electronic|2013|252|143|5
+381|Blue Radio 381|Yellow Cab Poets|Studio 1|Qawwali|2016|265|160|1
+382|Distant Radio 382|Mina Dar|Studio 2|Ghazal|2019|278|177|2
+383|Warm Radio 383|Copper Lions|Studio 3|Punjabi Pop|2022|291|194|3
+384|Fading Radio 384|Highrise Hymns|Studio 4|Indie|2025|304|211|4
+385|Midnight Mirror 385|Aabir and the North|Studio 5|Pop|1982|317|228|5
+386|Golden Mirror 386|Noor Echo|Studio 1|Rock|1985|330|245|1
+387|Quiet Mirror 387|Lahore Lights|Studio 2|Jazz|1988|343|262|2
+388|River Mirror 388|Indus Valley|Studio 3|Classical|1991|356|279|3
+389|Paper Mirror 389|Maya Rehman|Studio 4|Lo-fi|1994|129|296|4
+390|Silver Mirror 390|The Blue Minar|Studio 5|Hip-Hop|1997|142|313|5
+391|Lost Mirror 391|Sarmad Saeed|Studio 1|Folk|2000|155|330|1
+392|Love Song 392|Hania Waves|Studio 2|Electronic|2003|168|347|2
+393|Winter Mirror 393|Karachi Night Bus|Studio 3|Qawwali|2006|181|14|3
+394|Neon Mirror 394|Folk of Margalla|Studio 4|Ghazal|2009|194|31|4
+395|Slow Mirror 395|Zephyr Khan|Studio 5|Punjabi Pop|2012|207|48|5
+396|Bright Mirror 396|Amber Jazz Trio|Studio 1|Indie|2015|220|65|1
+397|Hidden Mirror 397|Ravi Street Band|Studio 2|Pop|2018|233|82|2
+398|Last Mirror 398|Meher Latif|Studio 3|Rock|2021|246|99|3
+399|Soft Mirror 399|Atlas Qawwal|Studio 4|Jazz|2024|259|116|4
+400|Wild Mirror 400|Neon Lahore|Studio 5|Classical|1981|272|133|5
+401|Northern Mirror 401|Desert Radio|Studio 1|Lo-fi|1984|285|150|1
+402|Empty Mirror 402|Pearl and Pine|Studio 2|Hip-Hop|1987|298|167|2
+403|Crimson Mirror 403|Omar Farid|Studio 3|Folk|1990|311|184|3
+404|Little Mirror 404|Sitar Circuit|Studio 4|Electronic|1993|324|201|4
+405|Blue Mirror 405|Yellow Cab Poets|Studio 5|Qawwali|1996|337|218|5
+406|Distant Mirror 406|Mina Dar|Studio 1|Ghazal|1999|350|235|1
+407|Warm Mirror 407|Copper Lions|Studio 2|Punjabi Pop|2002|363|252|2
+408|Fading Mirror 408|Highrise Hymns|Studio 3|Indie|2005|136|269|3
+409|Love Song 409|Aabir and the North|Studio 4|Pop|2008|149|286|4
+410|Golden Temple 410|Noor Echo|Studio 5|Rock|2011|162|303|5
+411|Quiet Temple 411|Lahore Lights|Studio 1|Jazz|2014|175|320|1
+412|River Temple 412|Indus Valley|Studio 2|Classical|2017|188|337|2
+413|Paper Temple 413|Maya Rehman|Studio 3|Lo-fi|2020|201|4|3
+414|Silver Temple 414|The Blue Minar|Studio 4|Hip-Hop|2023|214|21|4
+415|Lost Temple 415|Sarmad Saeed|Studio 5|Folk|1980|227|38|5
+416|Open Temple 416|Hania Waves|Studio 1|Electronic|1983|240|55|1
+417|Winter Temple 417|Karachi Night Bus|Studio 2|Qawwali|1986|253|72|2
+418|Neon Temple 418|Folk of Margalla|Studio 3|Ghazal|1989|266|89|3
+419|Slow Temple 419|Zephyr Khan|Studio 4|Punjabi Pop|1992|279|106|4
+420|Bright Temple 420|Amber Jazz Trio|Studio 5|Indie|1995|292|123|5
+421|Hidden Temple 421|Ravi Street Band|Studio 1|Pop|1998|305|140|1
+422|Last Temple 422|Meher Latif|Studio 2|Rock|2001|318|157|2
+423|Soft Temple 423|Atlas Qawwal|Studio 3|Jazz|2004|331|174|3
+424|Wild Temple 424|Neon Lahore|Studio 4|Classical|2007|344|191|4
+425|Northern Temple 425|Desert Radio|Studio 5|Lo-fi|2010|357|208|5
+426|Love Song 426|Pearl and Pine|Studio 1|Hip-Hop|2013|130|225|1
+427|Crimson Temple 427|Omar Farid|Studio 2|Folk|2016|143|242|2
+428|Little Temple 428|Sitar Circuit|Studio 3|Electronic|2019|156|259|3
+429|Blue Temple 429|Yellow Cab Poets|Studio 4|Qawwali|2022|169|276|4
+430|Distant Temple 430|Mina Dar|Studio 5|Ghazal|2025|182|293|5
+431|Warm Temple 431|Copper Lions|Studio 1|Punjabi Pop|1982|195|310|1
+432|Fading Temple 432|Highrise Hymns|Studio 2|Indie|1985|208|327|2
+433|Midnight Dream 433|Aabir and the North|Studio 3|Pop|1988|221|344|3
+434|Golden Dream 434|Noor Echo|Studio 4|Rock|1991|234|11|4
+435|Quiet Dream 435|Lahore Lights|Studio 5|Jazz|1994|247|28|5
+436|River Dream 436|Indus Valley|Studio 1|Classical|1997|260|45|1
+437|Paper Dream 437|Maya Rehman|Studio 2|Lo-fi|2000|273|62|2
+438|Silver Dream 438|The Blue Minar|Studio 3|Hip-Hop|2003|286|79|3
+439|Lost Dream 439|Sarmad Saeed|Studio 4|Folk|2006|299|96|4
+440|Open Dream 440|Hania Waves|Studio 5|Electronic|2009|312|113|5
+441|Winter Dream 441|Karachi Night Bus|Studio 1|Qawwali|2012|325|130|1
+442|Neon Dream 442|Folk of Margalla|Studio 2|Ghazal|2015|338|147|2
+443|Love Song 443|Zephyr Khan|Studio 3|Punjabi Pop|2018|351|164|3
+444|Bright Dream 444|Amber Jazz Trio|Studio 4|Indie|2021|364|181|4
+445|Hidden Dream 445|Ravi Street Band|Studio 5|Pop|2024|137|198|5
+446|Last Dream 446|Meher Latif|Studio 1|Rock|1981|150|215|1
+447|Soft Dream 447|Atlas Qawwal|Studio 2|Jazz|1984|163|232|2
+448|Wild Dream 448|Neon Lahore|Studio 3|Classical|1987|176|249|3
+449|Northern Dream 449|Desert Radio|Studio 4|Lo-fi|1990|189|266|4
+450|Empty Dream 450|Pearl and Pine|Studio 5|Hip-Hop|1993|202|283|5
+451|Crimson Dream 451|Omar Farid|Studio 1|Folk|1996|215|300|1
+452|Little Dream 452|Sitar Circuit|Studio 2|Electronic|1999|228|317|2
+453|Blue Dream 453|Yellow Cab Poets|Studio 3|Qawwali|2002|241|334|3
+454|Distant Dream 454|Mina Dar|Studio 4|Ghazal|2005|254|1|4
+455|Warm Dream 455|Copper Lions|Studio 5|Punjabi Pop|2008|267|18|5
+456|Fading Dream 456|Highrise Hymns|Studio 1|Indie|2011|280|35|1
+457|Midnight Avenue 457|Aabir and the North|Studio 2|Pop|2014|293|52|2
+458|Golden Avenue 458|Noor Echo|Studio 3|Rock|2017|306|69|3
+459|Quiet Avenue 459|Lahore Lights|Studio 4|Jazz|2020|319|86|4
+460|Love Song 460|Indus Valley|Studio 5|Classical|2023|332|103|5
+461|Paper Avenue 461|Maya Rehman|Studio 1|Lo-fi|1980|345|120|1
+462|Silver Avenue 462|The Blue Minar|Studio 2|Hip-Hop|1983|358|137|2
+463|Lost Avenue 463|Sarmad Saeed|Studio 3|Folk|1986|131|154|3
+464|Open Avenue 464|Hania Waves|Studio 4|Electronic|1989|144|171|4
+465|Winter Avenue 465|Karachi Night Bus|Studio 5|Qawwali|1992|157|188|5
+466|Neon Avenue 466|Folk of Margalla|Studio 1|Ghazal|1995|170|205|1
+467|Slow Avenue 467|Zephyr Khan|Studio 2|Punjabi Pop|1998|183|222|2
+468|Bright Avenue 468|Amber Jazz Trio|Studio 3|Indie|2001|196|239|3
+469|Hidden Avenue 469|Ravi Street Band|Studio 4|Pop|2004|209|256|4
+470|Last Avenue 470|Meher Latif|Studio 5|Rock|2007|222|273|5
+471|Soft Avenue 471|Atlas Qawwal|Studio 1|Jazz|2010|235|290|1
+472|Wild Avenue 472|Neon Lahore|Studio 2|Classical|2013|248|307|2
+473|Northern Avenue 473|Desert Radio|Studio 3|Lo-fi|2016|261|324|3
+474|Empty Avenue 474|Pearl and Pine|Studio 4|Hip-Hop|2019|274|341|4
+475|Crimson Avenue 475|Omar Farid|Studio 5|Folk|2022|287|8|5
+476|Little Avenue 476|Sitar Circuit|Studio 1|Electronic|2025|300|25|1
+477|Love Song 477|Yellow Cab Poets|Studio 2|Qawwali|1982|313|42|2
+478|Distant Avenue 478|Mina Dar|Studio 3|Ghazal|1985|326|59|3
+479|Warm Avenue 479|Copper Lions|Studio 4|Punjabi Pop|1988|339|76|4
+480|Fading Avenue 480|Highrise Hymns|Studio 5|Indie|1991|352|93|5
+481|Midnight Rain 481|Aabir and the North|Studio 1|Pop|1994|125|110|1
+482|Golden Rain 482|Noor Echo|Studio 2|Rock|1997|138|127|2
+483|Quiet Rain 483|Lahore Lights|Studio 3|Jazz|2000|151|144|3
+484|River Rain 484|Indus Valley|Studio 4|Classical|2003|164|161|4
+485|Paper Rain 485|Maya Rehman|Studio 5|Lo-fi|2006|177|178|5
+486|Silver Rain 486|The Blue Minar|Studio 1|Hip-Hop|2009|190|195|1
+487|Lost Rain 487|Sarmad Saeed|Studio 2|Folk|2012|203|212|2
+488|Open Rain 488|Hania Waves|Studio 3|Electronic|2015|216|229|3
+489|Winter Rain 489|Karachi Night Bus|Studio 4|Qawwali|2018|229|246|4
+490|Neon Rain 490|Folk of Margalla|Studio 5|Ghazal|2021|242|263|5
+491|Slow Rain 491|Zephyr Khan|Studio 1|Punjabi Pop|2024|255|280|1
+492|Bright Rain 492|Amber Jazz Trio|Studio 2|Indie|1981|268|297|2
+493|Hidden Rain 493|Ravi Street Band|Studio 3|Pop|1984|281|314|3
+494|Love Song 494|Meher Latif|Studio 4|Rock|1987|294|331|4
+495|Soft Rain 495|Atlas Qawwal|Studio 5|Jazz|1990|307|348|5
+496|Wild Rain 496|Neon Lahore|Studio 1|Classical|1993|320|15|1
+497|Northern Rain 497|Desert Radio|Studio 2|Lo-fi|1996|333|32|2
+498|Empty Rain 498|Pearl and Pine|Studio 3|Hip-Hop|1999|346|49|3
+499|Crimson Rain 499|Omar Farid|Studio 4|Folk|2002|359|66|4
+500|Little Rain 500|Sitar Circuit|Studio 5|Electronic|2005|132|83|5
+501|Blue Rain 501|Yellow Cab Poets|Studio 1|Qawwali|2008|145|100|1
+502|Distant Rain 502|Mina Dar|Studio 2|Ghazal|2011|158|117|2
+503|Warm Rain 503|Copper Lions|Studio 3|Punjabi Pop|2014|171|134|3
+504|Fading Rain 504|Highrise Hymns|Studio 4|Indie|2017|184|151|4
+505|Midnight Room 505|Aabir and the North|Studio 5|Pop|2020|197|168|5
+506|Golden Room 506|Noor Echo|Studio 1|Rock|2023|210|185|1
+507|Quiet Room 507|Lahore Lights|Studio 2|Jazz|1980|223|202|2
+508|River Room 508|Indus Valley|Studio 3|Classical|1983|236|219|3
+509|Paper Room 509|Maya Rehman|Studio 4|Lo-fi|1986|249|236|4
+510|Silver Room 510|The Blue Minar|Studio 5|Hip-Hop|1989|262|253|5
+511|Love Song 511|Sarmad Saeed|Studio 1|Folk|1992|275|270|1
+512|Open Room 512|Hania Waves|Studio 2|Electronic|1995|288|287|2
+513|Winter Room 513|Karachi Night Bus|Studio 3|Qawwali|1998|301|304|3
+514|Neon Room 514|Folk of Margalla|Studio 4|Ghazal|2001|314|321|4
+515|Slow Room 515|Zephyr Khan|Studio 5|Punjabi Pop|2004|327|338|5
+516|Bright Room 516|Amber Jazz Trio|Studio 1|Indie|2007|340|5|1
+517|Hidden Room 517|Ravi Street Band|Studio 2|Pop|2010|353|22|2
+518|Last Room 518|Meher Latif|Studio 3|Rock|2013|126|39|3
+519|Soft Room 519|Atlas Qawwal|Studio 4|Jazz|2016|139|56|4
+520|Wild Room 520|Neon Lahore|Studio 5|Classical|2019|152|73|5
+521|Northern Room 521|Desert Radio|Studio 1|Lo-fi|2022|165|90|1
+522|Empty Room 522|Pearl and Pine|Studio 2|Hip-Hop|2025|178|107|2
+523|Crimson Room 523|Omar Farid|Studio 3|Folk|1982|191|124|3
+524|Little Room 524|Sitar Circuit|Studio 4|Electronic|1985|204|141|4
+525|Blue Room 525|Yellow Cab Poets|Studio 5|Qawwali|1988|217|158|5
+526|Distant Room 526|Mina Dar|Studio 1|Ghazal|1991|230|175|1
+527|Warm Room 527|Copper Lions|Studio 2|Punjabi Pop|1994|243|192|2
+528|Love Song 528|Highrise Hymns|Studio 3|Indie|1997|256|209|3
+529|Midnight Highway 529|Aabir and the North|Studio 4|Pop|2000|269|226|4
+530|Golden Highway 530|Noor Echo|Studio 5|Rock|2003|282|243|5
+531|Quiet Highway 531|Lahore Lights|Studio 1|Jazz|2006|295|260|1
+532|River Highway 532|Indus Valley|Studio 2|Classical|2009|308|277|2
+533|Paper Highway 533|Maya Rehman|Studio 3|Lo-fi|2012|321|294|3
+534|Silver Highway 534|The Blue Minar|Studio 4|Hip-Hop|2015|334|311|4
+535|Lost Highway 535|Sarmad Saeed|Studio 5|Folk|2018|347|328|5
+536|Open Highway 536|Hania Waves|Studio 1|Electronic|2021|360|345|1
+537|Winter Highway 537|Karachi Night Bus|Studio 2|Qawwali|2024|133|12|2
+538|Neon Highway 538|Folk of Margalla|Studio 3|Ghazal|1981|146|29|3
+539|Slow Highway 539|Zephyr Khan|Studio 4|Punjabi Pop|1984|159|46|4
+540|Bright Highway 540|Amber Jazz Trio|Studio 5|Indie|1987|172|63|5
+541|Hidden Highway 541|Ravi Street Band|Studio 1|Pop|1990|185|80|1
+542|Last Highway 542|Meher Latif|Studio 2|Rock|1993|198|97|2
+543|Soft Highway 543|Atlas Qawwal|Studio 3|Jazz|1996|211|114|3
+544|Wild Highway 544|Neon Lahore|Studio 4|Classical|1999|224|131|4
+545|Love Song 545|Desert Radio|Studio 5|Lo-fi|2002|237|148|5
+546|Empty Highway 546|Pearl and Pine|Studio 1|Hip-Hop|2005|250|165|1
+547|Crimson Highway 547|Omar Farid|Studio 2|Folk|2008|263|182|2
+548|Little Highway 548|Sitar Circuit|Studio 3|Electronic|2011|276|199|3
+549|Blue Highway 549|Yellow Cab Poets|Studio 4|Qawwali|2014|289|216|4
+550|Distant Highway 550|Mina Dar|Studio 5|Ghazal|2017|302|233|5
+551|Warm Highway 551|Copper Lions|Studio 1|Punjabi Pop|2020|315|250|1
+552|Fading Highway 552|Highrise Hymns|Studio 2|Indie|2023|328|267|2
+553|Midnight Letter 553|Aabir and the North|Studio 3|Pop|1980|341|284|3
+554|Golden Letter 554|Noor Echo|Studio 4|Rock|1983|354|301|4
+555|Quiet Letter 555|Lahore Lights|Studio 5|Jazz|1986|127|318|5
+556|River Letter 556|Indus Valley|Studio 1|Classical|1989|140|335|1
+557|Paper Letter 557|Maya Rehman|Studio 2|Lo-fi|1992|153|2|2
+558|Silver Letter 558|The Blue Minar|Studio 3|Hip-Hop|1995|166|19|3
+559|Lost Letter 559|Sarmad Saeed|Studio 4|Folk|1998|179|36|4
+560|Open Letter 560|Hania Waves|Studio 5|Electronic|2001|192|53|5
+561|Winter Letter 561|Karachi Night Bus|Studio 1|Qawwali|2004|205|70|1
+562|Love Song 562|Folk of Margalla|Studio 2|Ghazal|2007|218|87|2
+563|Slow Letter 563|Zephyr Khan|Studio 3|Punjabi Pop|2010|231|104|3
+564|Bright Letter 564|Amber Jazz Trio|Studio 4|Indie|2013|244|121|4
+565|Hidden Letter 565|Ravi Street Band|Studio 5|Pop|2016|257|138|5
+566|Last Letter 566|Meher Latif|Studio 1|Rock|2019|270|155|1
+567|Soft Letter 567|Atlas Qawwal|Studio 2|Jazz|2022|283|172|2
+568|Wild Letter 568|Neon Lahore|Studio 3|Classical|2025|296|189|3
+569|Northern Letter 569|Desert Radio|Studio 4|Lo-fi|1982|309|206|4
+570|Empty Letter 570|Pearl and Pine|Studio 5|Hip-Hop|1985|322|223|5
+571|Crimson Letter 571|Omar Farid|Studio 1|Folk|1988|335|240|1
+572|Little Letter 572|Sitar Circuit|Studio 2|Electronic|1991|348|257|2
+573|Blue Letter 573|Yellow Cab Poets|Studio 3|Qawwali|1994|361|274|3
+574|Distant Letter 574|Mina Dar|Studio 4|Ghazal|1997|134|291|4
+575|Warm Letter 575|Copper Lions|Studio 5|Punjabi Pop|2000|147|308|5
+576|Fading Letter 576|Highrise Hymns|Studio 1|Indie|2003|160|325|1
+577|Midnight Garden 577|Aabir and the North|Studio 2|Pop|2006|173|342|2
+578|Golden Garden 578|Noor Echo|Studio 3|Rock|2009|186|9|3
+579|Love Song 579|Lahore Lights|Studio 4|Jazz|2012|199|26|4
+580|River Garden 580|Indus Valley|Studio 5|Classical|2015|212|43|5
+581|Paper Garden 581|Maya Rehman|Studio 1|Lo-fi|2018|225|60|1
+582|Silver Garden 582|The Blue Minar|Studio 2|Hip-Hop|2021|238|77|2
+583|Lost Garden 583|Sarmad Saeed|Studio 3|Folk|2024|251|94|3
+584|Open Garden 584|Hania Waves|Studio 4|Electronic|1981|264|111|4
+585|Winter Garden 585|Karachi Night Bus|Studio 5|Qawwali|1984|277|128|5
+586|Neon Garden 586|Folk of Margalla|Studio 1|Ghazal|1987|290|145|1
+587|Slow Garden 587|Zephyr Khan|Studio 2|Punjabi Pop|1990|303|162|2
+588|Bright Garden 588|Amber Jazz Trio|Studio 3|Indie|1993|316|179|3
+589|Hidden Garden 589|Ravi Street Band|Studio 4|Pop|1996|329|196|4
+590|Last Garden 590|Meher Latif|Studio 5|Rock|1999|342|213|5
+591|Soft Garden 591|Atlas Qawwal|Studio 1|Jazz|2002|355|230|1
+592|Wild Garden 592|Neon Lahore|Studio 2|Classical|2005|128|247|2
+593|Northern Garden 593|Desert Radio|Studio 3|Lo-fi|2008|141|264|3
+594|Empty Garden 594|Pearl and Pine|Studio 4|Hip-Hop|2011|154|281|4
+595|Crimson Garden 595|Omar Farid|Studio 5|Folk|2014|167|298|5
+596|Love Song 596|Sitar Circuit|Studio 1|Electronic|2017|180|315|1
+597|Blue Garden 597|Yellow Cab Poets|Studio 2|Qawwali|2020|193|332|2
+598|Distant Garden 598|Mina Dar|Studio 3|Ghazal|2023|206|349|3
+599|Warm Garden 599|Copper Lions|Studio 4|Punjabi Pop|1980|219|16|4
+600|Fading Garden 600|Highrise Hymns|Studio 5|Indie|1983|232|33|5
+601|Midnight Station 601|Aabir and the North|Studio 1|Pop|1986|245|50|1
+602|Golden Station 602|Noor Echo|Studio 2|Rock|1989|258|67|2
+603|Quiet Station 603|Lahore Lights|Studio 3|Jazz|1992|271|84|3
+604|River Station 604|Indus Valley|Studio 4|Classical|1995|284|101|4
+605|Paper Station 605|Maya Rehman|Studio 5|Lo-fi|1998|297|118|5
+606|Silver Station 606|The Blue Minar|Studio 1|Hip-Hop|2001|310|135|1
+607|Lost Station 607|Sarmad Saeed|Studio 2|Folk|2004|323|152|2
+608|Open Station 608|Hania Waves|Studio 3|Electronic|2007|336|169|3
+609|Winter Station 609|Karachi Night Bus|Studio 4|Qawwali|2010|349|186|4
+610|Neon Station 610|Folk of Margalla|Studio 5|Ghazal|2013|362|203|5
+611|Slow Station 611|Zephyr Khan|Studio 1|Punjabi Pop|2016|135|220|1
+612|Bright Station 612|Amber Jazz Trio|Studio 2|Indie|2019|148|237|2
+613|Love Song 613|Ravi Street Band|Studio 3|Pop|2022|161|254|3
+614|Last Station 614|Meher Latif|Studio 4|Rock|2025|174|271|4
+615|Soft Station 615|Atlas Qawwal|Studio 5|Jazz|1982|187|288|5
+616|Wild Station 616|Neon Lahore|Studio 1|Classical|1985|200|305|1
+617|Northern Station 617|Desert Radio|Studio 2|Lo-fi|1988|213|322|2
+618|Empty Station 618|Pearl and Pine|Studio 3|Hip-Hop|1991|226|339|3
+619|Crimson Station 619|Omar Farid|Studio 4|Folk|1994|239|6|4
+620|Little Station 620|Sitar Circuit|Studio 5|Electronic|1997|252|23|5
+621|Blue Station 621|Yellow Cab Poets|Studio 1|Qawwali|2000|265|40|1
+622|Distant Station 622|Mina Dar|Studio 2|Ghazal|2003|278|57|2
+623|Warm Station 623|Copper Lions|Studio 3|Punjabi Pop|2006|291|74|3
+624|Fading Station 624|Highrise Hymns|Studio 4|Indie|2009|304|91|4
+625|Midnight Window 625|Aabir and the North|Studio 5|Pop|2012|317|108|5
+626|Golden Window 626|Noor Echo|Studio 1|Rock|2015|330|125|1
+627|Quiet Window 627|Lahore Lights|Studio 2|Jazz|2018|343|142|2
+628|River Window 628|Indus Valley|Studio 3|Classical|2021|356|159|3
+629|Paper Window 629|Maya Rehman|Studio 4|Lo-fi|2024|129|176|4
+630|Love Song 630|The Blue Minar|Studio 5|Hip-Hop|1981|142|193|5
+631|Lost Window 631|Sarmad Saeed|Studio 1|Folk|1984|155|210|1
+632|Open Window 632|Hania Waves|Studio 2|Electronic|1987|168|227|2
+633|Winter Window 633|Karachi Night Bus|Studio 3|Qawwali|1990|181|244|3
+634|Neon Window 634|Folk of Margalla|Studio 4|Ghazal|1993|194|261|4
+635|Slow Window 635|Zephyr Khan|Studio 5|Punjabi Pop|1996|207|278|5
+636|Bright Window 636|Amber Jazz Trio|Studio 1|Indie|1999|220|295|1
+637|Hidden Window 637|Ravi Street Band|Studio 2|Pop|2002|233|312|2
+638|Last Window 638|Meher Latif|Studio 3|Rock|2005|246|329|3
+639|Soft Window 639|Atlas Qawwal|Studio 4|Jazz|2008|259|346|4
+640|Wild Window 640|Neon Lahore|Studio 5|Classical|2011|272|13|5
+641|Northern Window 641|Desert Radio|Studio 1|Lo-fi|2014|285|30|1
+642|Empty Window 642|Pearl and Pine|Studio 2|Hip-Hop|2017|298|47|2
+643|Crimson Window 643|Omar Farid|Studio 3|Folk|2020|311|64|3
+644|Little Window 644|Sitar Circuit|Studio 4|Electronic|2023|324|81|4
+645|Blue Window 645|Yellow Cab Poets|Studio 5|Qawwali|1980|337|98|5
+646|Distant Window 646|Mina Dar|Studio 1|Ghazal|1983|350|115|1
+647|Love Song 647|Copper Lions|Studio 2|Punjabi Pop|1986|363|132|2
+648|Fading Window 648|Highrise Hymns|Studio 3|Indie|1989|136|149|3
+649|Midnight Monsoon 649|Aabir and the North|Studio 4|Pop|1992|149|166|4
+650|Golden Monsoon 650|Noor Echo|Studio 5|Rock|1995|162|183|5
+651|Quiet Monsoon 651|Lahore Lights|Studio 1|Jazz|1998|175|200|1
+652|River Monsoon 652|Indus Valley|Studio 2|Classical|2001|188|217|2
+653|Paper Monsoon 653|Maya Rehman|Studio 3|Lo-fi|2004|201|234|3
+654|Silver Monsoon 654|The Blue Minar|Studio 4|Hip-Hop|2007|214|251|4
+655|Lost Monsoon 655|Sarmad Saeed|Studio 5|Folk|2010|227|268|5
+656|Open Monsoon 656|Hania Waves|Studio 1|Electronic|2013|240|285|1
+657|Winter Monsoon 657|Karachi Night Bus|Studio 2|Qawwali|2016|253|302|2
+658|Neon Monsoon 658|Folk of Margalla|Studio 3|Ghazal|2019|266|319|3
+659|Slow Monsoon 659|Zephyr Khan|Studio 4|Punjabi Pop|2022|279|336|4
+660|Bright Monsoon 660|Amber Jazz Trio|Studio 5|Indie|2025|292|3|5
+661|Hidden Monsoon 661|Ravi Street Band|Studio 1|Pop|1982|305|20|1
+662|Last Monsoon 662|Meher Latif|Studio 2|Rock|1985|318|37|2
+663|Soft Monsoon 663|Atlas Qawwal|Studio 3|Jazz|1988|331|54|3
+664|Love Song 664|Neon Lahore|Studio 4|Classical|1991|344|71|4
+665|Northern Monsoon 665|Desert Radio|Studio 5|Lo-fi|1994|357|88|5
+666|Empty Monsoon 666|Pearl and Pine|Studio 1|Hip-Hop|1997|130|105|1
+667|Crimson Monsoon 667|Omar Farid|Studio 2|Folk|2000|143|122|2
+668|Little Monsoon 668|Sitar Circuit|Studio 3|Electronic|2003|156|139|3
+669|Blue Monsoon 669|Yellow Cab Poets|Studio 4|Qawwali|2006|169|156|4
+670|Distant Monsoon 670|Mina Dar|Studio 5|Ghazal|2009|182|173|5
+671|Warm Monsoon 671|Copper Lions|Studio 1|Punjabi Pop|2012|195|190|1
+672|Fading Monsoon 672|Highrise Hymns|Studio 2|Indie|2015|208|207|2
+673|Midnight Lantern 673|Aabir and the North|Studio 3|Pop|2018|221|224|3
+674|Golden Lantern 674|Noor Echo|Studio 4|Rock|2021|234|241|4
+675|Quiet Lantern 675|Lahore Lights|Studio 5|Jazz|2024|247|258|5
+676|River Lantern 676|Indus Valley|Studio 1|Classical|1981|260|275|1
+677|Paper Lantern 677|Maya Rehman|Studio 2|Lo-fi|1984|273|292|2
+678|Silver Lantern 678|The Blue Minar|Studio 3|Hip-Hop|1987|286|309|3
+679|Lost Lantern 679|Sarmad Saeed|Studio 4|Folk|1990|299|326|4
+680|Open Lantern 680|Hania Waves|Studio 5|Electronic|1993|312|343|5
+681|Love Song 681|Karachi Night Bus|Studio 1|Qawwali|1996|325|10|1
+682|Neon Lantern 682|Folk of Margalla|Studio 2|Ghazal|1999|338|27|2
+683|Slow Lantern 683|Zephyr Khan|Studio 3|Punjabi Pop|2002|351|44|3
+684|Bright Lantern 684|Amber Jazz Trio|Studio 4|Indie|2005|364|61|4
+685|Hidden Lantern 685|Ravi Street Band|Studio 5|Pop|2008|137|78|5
+686|Last Lantern 686|Meher Latif|Studio 1|Rock|2011|150|95|1
+687|Soft Lantern 687|Atlas Qawwal|Studio 2|Jazz|2014|163|112|2
+688|Wild Lantern 688|Neon Lahore|Studio 3|Classical|2017|176|129|3
+689|Northern Lantern 689|Desert Radio|Studio 4|Lo-fi|2020|189|146|4
+690|Empty Lantern 690|Pearl and Pine|Studio 5|Hip-Hop|2023|202|163|5
+691|Crimson Lantern 691|Omar Farid|Studio 1|Folk|1980|215|180|1
+692|Little Lantern 692|Sitar Circuit|Studio 2|Electronic|1983|228|197|2
+693|Blue Lantern 693|Yellow Cab Poets|Studio 3|Qawwali|1986|241|214|3
+694|Distant Lantern 694|Mina Dar|Studio 4|Ghazal|1989|254|231|4
+695|Warm Lantern 695|Copper Lions|Studio 5|Punjabi Pop|1992|267|248|5
+696|Fading Lantern 696|Highrise Hymns|Studio 1|Indie|1995|280|265|1
+697|Midnight Market 697|Aabir and the North|Studio 2|Pop|1998|293|282|2
+698|Love Song 698|Noor Echo|Studio 3|Rock|2001|306|299|3
+699|Quiet Market 699|Lahore Lights|Studio 4|Jazz|2004|319|316|4
+700|River Market 700|Indus Valley|Studio 5|Classical|2007|332|333|5
+701|Paper Market 701|Maya Rehman|Studio 1|Lo-fi|2010|345|0|1
+702|Silver Market 702|The Blue Minar|Studio 2|Hip-Hop|2013|358|17|2
+703|Lost Market 703|Sarmad Saeed|Studio 3|Folk|2016|131|34|3
+704|Open Market 704|Hania Waves|Studio 4|Electronic|2019|144|51|4
+705|Winter Market 705|Karachi Night Bus|Studio 5|Qawwali|2022|157|68|5
+706|Neon Market 706|Folk of Margalla|Studio 1|Ghazal|2025|170|85|1
+707|Slow Market 707|Zephyr Khan|Studio 2|Punjabi Pop|1982|183|102|2
+708|Bright Market 708|Amber Jazz Trio|Studio 3|Indie|1985|196|119|3
+709|Hidden Market 709|Ravi Street Band|Studio 4|Pop|1988|209|136|4
+710|Last Market 710|Meher Latif|Studio 5|Rock|1991|222|153|5
+711|Soft Market 711|Atlas Qawwal|Studio 1|Jazz|1994|235|170|1
+712|Wild Market 712|Neon Lahore|Studio 2|Classical|1997|248|187|2
+713|Northern Market 713|Desert Radio|Studio 3|Lo-fi|2000|261|204|3
+714|Empty Market 714|Pearl and Pine|Studio 4|Hip-Hop|2003|274|221|4
+715|Love Song 715|Omar Farid|Studio 5|Folk|2006|287|238|5
+716|Little Market 716|Sitar Circuit|Studio 1|Electronic|2009|300|255|1
+717|Blue Market 717|Yellow Cab Poets|Studio 2|Qawwali|2012|313|272|2
+718|Distant Market 718|Mina Dar|Studio 3|Ghazal|2015|326|289|3
+719|Warm Market 719|Copper Lions|Studio 4|Punjabi Pop|2018|339|306|4
+720|Fading Market 720|Highrise Hymns|Studio 5|Indie|2021|352|323|5
+721|Midnight Echo 721|Aabir and the North|Studio 1|Pop|2024|125|340|1
+722|Golden Echo 722|Noor Echo|Studio 2|Rock|1981|138|7|2
+723|Quiet Echo 723|Lahore Lights|Studio 3|Jazz|1984|151|24|3
+724|River Echo 724|Indus Valley|Studio 4|Classical|1987|164|41|4
+725|Paper Echo 725|Maya Rehman|Studio 5|Lo-fi|1990|177|58|5
+726|Silver Echo 726|The Blue Minar|Studio 1|Hip-Hop|1993|190|75|1
+727|Lost Echo 727|Sarmad Saeed|Studio 2|Folk|1996|203|92|2
+728|Open Echo 728|Hania Waves|Studio 3|Electronic|1999|216|109|3
+729|Winter Echo 729|Karachi Night Bus|Studio 4|Qawwali|2002|229|126|4
+730|Neon Echo 730|Folk of Margalla|Studio 5|Ghazal|2005|242|143|5
+731|Slow Echo 731|Zephyr Khan|Studio 1|Punjabi Pop|2008|255|160|1
+732|Love Song 732|Amber Jazz Trio|Studio 2|Indie|2011|268|177|2
+733|Hidden Echo 733|Ravi Street Band|Studio 3|Pop|2014|281|194|3
+734|Last Echo 734|Meher Latif|Studio 4|Rock|2017|294|211|4
+735|Soft Echo 735|Atlas Qawwal|Studio 5|Jazz|2020|307|228|5
+736|Wild Echo 736|Neon Lahore|Studio 1|Classical|2023|320|245|1
+737|Northern Echo 737|Desert Radio|Studio 2|Lo-fi|1980|333|262|2
+738|Empty Echo 738|Pearl and Pine|Studio 3|Hip-Hop|1983|346|279|3
+739|Crimson Echo 739|Omar Farid|Studio 4|Folk|1986|359|296|4
+740|Little Echo 740|Sitar Circuit|Studio 5|Electronic|1989|132|313|5
+741|Blue Echo 741|Yellow Cab Poets|Studio 1|Qawwali|1992|145|330|1
+742|Distant Echo 742|Mina Dar|Studio 2|Ghazal|1995|158|347|2
+743|Warm Echo 743|Copper Lions|Studio 3|Punjabi Pop|1998|171|14|3
+744|Fading Echo 744|Highrise Hymns|Studio 4|Indie|2001|184|31|4
+745|Midnight Boulevard 745|Aabir and the North|Studio 5|Pop|2004|197|48|5
+746|Golden Boulevard 746|Noor Echo|Studio 1|Rock|2007|210|65|1
+747|Quiet Boulevard 747|Lahore Lights|Studio 2|Jazz|2010|223|82|2
+748|River Boulevard 748|Indus Valley|Studio 3|Classical|2013|236|99|3
+749|Love Song 749|Maya Rehman|Studio 4|Lo-fi|2016|249|116|4
+750|Silver Boulevard 750|The Blue Minar|Studio 5|Hip-Hop|2019|262|133|5
+751|Lost Boulevard 751|Sarmad Saeed|Studio 1|Folk|2022|275|150|1
+752|Open Boulevard 752|Hania Waves|Studio 2|Electronic|2025|288|167|2
+753|Winter Boulevard 753|Karachi Night Bus|Studio 3|Qawwali|1982|301|184|3
+754|Neon Boulevard 754|Folk of Margalla|Studio 4|Ghazal|1985|314|201|4
+755|Slow Boulevard 755|Zephyr Khan|Studio 5|Punjabi Pop|1988|327|218|5
+756|Bright Boulevard 756|Amber Jazz Trio|Studio 1|Indie|1991|340|235|1
+757|Hidden Boulevard 757|Ravi Street Band|Studio 2|Pop|1994|353|252|2
+758|Last Boulevard 758|Meher Latif|Studio 3|Rock|1997|126|269|3
+759|Soft Boulevard 759|Atlas Qawwal|Studio 4|Jazz|2000|139|286|4
+760|Wild Boulevard 760|Neon Lahore|Studio 5|Classical|2003|152|303|5
+761|Northern Boulevard 761|Desert Radio|Studio 1|Lo-fi|2006|165|320|1
+762|Empty Boulevard 762|Pearl and Pine|Studio 2|Hip-Hop|2009|178|337|2
+763|Crimson Boulevard 763|Omar Farid|Studio 3|Folk|2012|191|4|3
+764|Little Boulevard 764|Sitar Circuit|Studio 4|Electronic|2015|204|21|4
+765|Blue Boulevard 765|Yellow Cab Poets|Studio 5|Qawwali|2018|217|38|5
+766|Love Song 766|Mina Dar|Studio 1|Ghazal|2021|230|55|1
+767|Warm Boulevard 767|Copper Lions|Studio 2|Punjabi Pop|2024|243|72|2
+768|Fading Boulevard 768|Highrise Hymns|Studio 3|Indie|1981|256|89|3
+769|Midnight Prayer 769|Aabir and the North|Studio 4|Pop|1984|269|106|4
+770|Golden Prayer 770|Noor Echo|Studio 5|Rock|1987|282|123|5
+771|Quiet Prayer 771|Lahore Lights|Studio 1|Jazz|1990|295|140|1
+772|River Prayer 772|Indus Valley|Studio 2|Classical|1993|308|157|2
+773|Paper Prayer 773|Maya Rehman|Studio 3|Lo-fi|1996|321|174|3
+774|Silver Prayer 774|The Blue Minar|Studio 4|Hip-Hop|1999|334|191|4
+775|Lost Prayer 775|Sarmad Saeed|Studio 5|Folk|2002|347|208|5
+776|Open Prayer 776|Hania Waves|Studio 1|Electronic|2005|360|225|1
+777|Winter Prayer 777|Karachi Night Bus|Studio 2|Qawwali|2008|133|242|2
+778|Neon Prayer 778|Folk of Margalla|Studio 3|Ghazal|2011|146|259|3
+779|Slow Prayer 779|Zephyr Khan|Studio 4|Punjabi Pop|2014|159|276|4
+780|Bright Prayer 780|Amber Jazz Trio|Studio 5|Indie|2017|172|293|5
+781|Hidden Prayer 781|Ravi Street Band|Studio 1|Pop|2020|185|310|1
+782|Last Prayer 782|Meher Latif|Studio 2|Rock|2023|198|327|2
+783|Love Song 783|Atlas Qawwal|Studio 3|Jazz|1980|211|344|3
+784|Wild Prayer 784|Neon Lahore|Studio 4|Classical|1983|224|11|4
+785|Northern Prayer 785|Desert Radio|Studio 5|Lo-fi|1986|237|28|5
+786|Empty Prayer 786|Pearl and Pine|Studio 1|Hip-Hop|1989|250|45|1
+787|Crimson Prayer 787|Omar Farid|Studio 2|Folk|1992|263|62|2
+788|Little Prayer 788|Sitar Circuit|Studio 3|Electronic|1995|276|79|3
+789|Blue Prayer 789|Yellow Cab Poets|Studio 4|Qawwali|1998|289|96|4
+790|Distant Prayer 790|Mina Dar|Studio 5|Ghazal|2001|302|113|5
+791|Warm Prayer 791|Copper Lions|Studio 1|Punjabi Pop|2004|315|130|1
+792|Fading Prayer 792|Highrise Hymns|Studio 2|Indie|2007|328|147|2
+793|Midnight Cassette 793|Aabir and the North|Studio 3|Pop|2010|341|164|3
+794|Golden Cassette 794|Noor Echo|Studio 4|Rock|2013|354|181|4
+795|Quiet Cassette 795|Lahore Lights|Studio 5|Jazz|2016|127|198|5
+796|River Cassette 796|Indus Valley|Studio 1|Classical|2019|140|215|1
+797|Paper Cassette 797|Maya Rehman|Studio 2|Lo-fi|2022|153|232|2
+798|Silver Cassette 798|The Blue Minar|Studio 3|Hip-Hop|2025|166|249|3
+799|Lost Cassette 799|Sarmad Saeed|Studio 4|Folk|1982|179|266|4
+800|Love Song 800|Hania Waves|Studio 5|Electronic|1985|192|283|5
+801|Winter Cassette 801|Karachi Night Bus|Studio 1|Qawwali|1988|205|300|1
+802|Neon Cassette 802|Folk of Margalla|Studio 2|Ghazal|1991|218|317|2
+803|Slow Cassette 803|Zephyr Khan|Studio 3|Punjabi Pop|1994|231|334|3
+804|Bright Cassette 804|Amber Jazz Trio|Studio 4|Indie|1997|244|1|4
+805|Hidden Cassette 805|Ravi Street Band|Studio 5|Pop|2000|257|18|5
+806|Last Cassette 806|Meher Latif|Studio 1|Rock|2003|270|35|1
+807|Soft Cassette 807|Atlas Qawwal|Studio 2|Jazz|2006|283|52|2
+808|Wild Cassette 808|Neon Lahore|Studio 3|Classical|2009|296|69|3
+809|Northern Cassette 809|Desert Radio|Studio 4|Lo-fi|2012|309|86|4
+810|Empty Cassette 810|Pearl and Pine|Studio 5|Hip-Hop|2015|322|103|5
+811|Crimson Cassette 811|Omar Farid|Studio 1|Folk|2018|335|120|1
+812|Little Cassette 812|Sitar Circuit|Studio 2|Electronic|2021|348|137|2
+813|Blue Cassette 813|Yellow Cab Poets|Studio 3|Qawwali|2024|361|154|3
+814|Distant Cassette 814|Mina Dar|Studio 4|Ghazal|1981|134|171|4
+815|Warm Cassette 815|Copper Lions|Studio 5|Punjabi Pop|1984|147|188|5
+816|Fading Cassette 816|Highrise Hymns|Studio 1|Indie|1987|160|205|1
+817|Love Song 817|Aabir and the North|Studio 2|Pop|1990|173|222|2
+818|Golden Skyline 818|Noor Echo|Studio 3|Rock|1993|186|239|3
+819|Quiet Skyline 819|Lahore Lights|Studio 4|Jazz|1996|199|256|4
+820|River Skyline 820|Indus Valley|Studio 5|Classical|1999|212|273|5
+821|Paper Skyline 821|Maya Rehman|Studio 1|Lo-fi|2002|225|290|1
+822|Silver Skyline 822|The Blue Minar|Studio 2|Hip-Hop|2005|238|307|2
+823|Lost Skyline 823|Sarmad Saeed|Studio 3|Folk|2008|251|324|3
+824|Open Skyline 824|Hania Waves|Studio 4|Electronic|2011|264|341|4
+825|Winter Skyline 825|Karachi Night Bus|Studio 5|Qawwali|2014|277|8|5
+826|Neon Skyline 826|Folk of Margalla|Studio 1|Ghazal|2017|290|25|1
+827|Slow Skyline 827|Zephyr Khan|Studio 2|Punjabi Pop|2020|303|42|2
+828|Bright Skyline 828|Amber Jazz Trio|Studio 3|Indie|2023|316|59|3
+829|Hidden Skyline 829|Ravi Street Band|Studio 4|Pop|1980|329|76|4
+830|Last Skyline 830|Meher Latif|Studio 5|Rock|1983|342|93|5
+831|Soft Skyline 831|Atlas Qawwal|Studio 1|Jazz|1986|355|110|1
+832|Wild Skyline 832|Neon Lahore|Studio 2|Classical|1989|128|127|2
+833|Northern Skyline 833|Desert Radio|Studio 3|Lo-fi|1992|141|144|3
+834|Love Song 834|Pearl and Pine|Studio 4|Hip-Hop|1995|154|161|4
+835|Crimson Skyline 835|Omar Farid|Studio 5|Folk|1998|167|178|5
+836|Little Skyline 836|Sitar Circuit|Studio 1|Electronic|2001|180|195|1
+837|Blue Skyline 837|Yellow Cab Poets|Studio 2|Qawwali|2004|193|212|2
+838|Distant Skyline 838|Mina Dar|Studio 3|Ghazal|2007|206|229|3
+839|Warm Skyline 839|Copper Lions|Studio 4|Punjabi Pop|2010|219|246|4
+840|Fading Skyline 840|Highrise Hymns|Studio 5|Indie|2013|232|263|5
+841|Midnight Harbor 841|Aabir and the North|Studio 1|Pop|2016|245|280|1
+842|Golden Harbor 842|Noor Echo|Studio 2|Rock|2019|258|297|2
+843|Quiet Harbor 843|Lahore Lights|Studio 3|Jazz|2022|271|314|3
+844|River Harbor 844|Indus Valley|Studio 4|Classical|2025|284|331|4
+845|Paper Harbor 845|Maya Rehman|Studio 5|Lo-fi|1982|297|348|5
+846|Silver Harbor 846|The Blue Minar|Studio 1|Hip-Hop|1985|310|15|1
+847|Lost Harbor 847|Sarmad Saeed|Studio 2|Folk|1988|323|32|2
+848|Open Harbor 848|Hania Waves|Studio 3|Electronic|1991|336|49|3
+849|Winter Harbor 849|Karachi Night Bus|Studio 4|Qawwali|1994|349|66|4
+850|Neon Harbor 850|Folk of Margalla|Studio 5|Ghazal|1997|362|83|5
+851|Love Song 851|Zephyr Khan|Studio 1|Punjabi Pop|2000|135|100|1
+852|Bright Harbor 852|Amber Jazz Trio|Studio 2|Indie|2003|148|117|2
+853|Hidden Harbor 853|Ravi Street Band|Studio 3|Pop|2006|161|134|3
+854|Last Harbor 854|Meher Latif|Studio 4|Rock|2009|174|151|4
+855|Soft Harbor 855|Atlas Qawwal|Studio 5|Jazz|2012|187|168|5
+856|Wild Harbor 856|Neon Lahore|Studio 1|Classical|2015|200|185|1
+857|Northern Harbor 857|Desert Radio|Studio 2|Lo-fi|2018|213|202|2
+858|Empty Harbor 858|Pearl and Pine|Studio 3|Hip-Hop|2021|226|219|3
+859|Crimson Harbor 859|Omar Farid|Studio 4|Folk|2024|239|236|4
+860|Little Harbor 860|Sitar Circuit|Studio 5|Electronic|1981|252|253|5
+861|Blue Harbor 861|Yellow Cab Poets|Studio 1|Qawwali|1984|265|270|1
+862|Distant Harbor 862|Mina Dar|Studio 2|Ghazal|1987|278|287|2
+863|Warm Harbor 863|Copper Lions|Studio 3|Punjabi Pop|1990|291|304|3
+864|Fading Harbor 864|Highrise Hymns|Studio 4|Indie|1993|304|321|4
+865|Midnight Courtyard 865|Aabir and the North|Studio 5|Pop|1996|317|338|5
+866|Golden Courtyard 866|Noor Echo|Studio 1|Rock|1999|330|5|1
+867|Quiet Courtyard 867|Lahore Lights|Studio 2|Jazz|2002|343|22|2
+868|Love Song 868|Indus Valley|Studio 3|Classical|2005|356|39|3
+869|Paper Courtyard 869|Maya Rehman|Studio 4|Lo-fi|2008|129|56|4
+870|Silver Courtyard 870|The Blue Minar|Studio 5|Hip-Hop|2011|142|73|5
+871|Lost Courtyard 871|Sarmad Saeed|Studio 1|Folk|2014|155|90|1
+872|Open Courtyard 872|Hania Waves|Studio 2|Electronic|2017|168|107|2
+873|Winter Courtyard 873|Karachi Night Bus|Studio 3|Qawwali|2020|181|124|3
+874|Neon Courtyard 874|Folk of Margalla|Studio 4|Ghazal|2023|194|141|4
+875|Slow Courtyard 875|Zephyr Khan|Studio 5|Punjabi Pop|1980|207|158|5
+876|Bright Courtyard 876|Amber Jazz Trio|Studio 1|Indie|1983|220|175|1
+877|Hidden Courtyard 877|Ravi Street Band|Studio 2|Pop|1986|233|192|2
+878|Last Courtyard 878|Meher Latif|Studio 3|Rock|1989|246|209|3
+879|Soft Courtyard 879|Atlas Qawwal|Studio 4|Jazz|1992|259|226|4
+880|Wild Courtyard 880|Neon Lahore|Studio 5|Classical|1995|272|243|5
+881|Northern Courtyard 881|Desert Radio|Studio 1|Lo-fi|1998|285|260|1
+882|Empty Courtyard 882|Pearl and Pine|Studio 2|Hip-Hop|2001|298|277|2
+883|Crimson Courtyard 883|Omar Farid|Studio 3|Folk|2004|311|294|3
+884|Little Courtyard 884|Sitar Circuit|Studio 4|Electronic|2007|324|311|4
+885|Love Song 885|Yellow Cab Poets|Studio 5|Qawwali|2010|337|328|5
+886|Distant Courtyard 886|Mina Dar|Studio 1|Ghazal|2013|350|345|1
+887|Warm Courtyard 887|Copper Lions|Studio 2|Punjabi Pop|2016|363|12|2
+888|Fading Courtyard 888|Highrise Hymns|Studio 3|Indie|2019|136|29|3
+889|Midnight Radio 889|Aabir and the North|Studio 4|Pop|2022|149|46|4
+890|Golden Radio 890|Noor Echo|Studio 5|Rock|2025|162|63|5
+891|Quiet Radio 891|Lahore Lights|Studio 1|Jazz|1982|175|80|1
+892|River Radio 892|Indus Valley|Studio 2|Classical|1985|188|97|2
+893|Paper Radio 893|Maya Rehman|Studio 3|Lo-fi|1988|201|114|3
+894|Silver Radio 894|The Blue Minar|Studio 4|Hip-Hop|1991|214|131|4
+895|Lost Radio 895|Sarmad Saeed|Studio 5|Folk|1994|227|148|5
+896|Open Radio 896|Hania Waves|Studio 1|Electronic|1997|240|165|1
+897|Winter Radio 897|Karachi Night Bus|Studio 2|Qawwali|2000|253|182|2
+898|Neon Radio 898|Folk of Margalla|Studio 3|Ghazal|2003|266|199|3
+899|Slow Radio 899|Zephyr Khan|Studio 4|Punjabi Pop|2006|279|216|4
+900|Bright Radio 900|Amber Jazz Trio|Studio 5|Indie|2009|292|233|5
+901|Hidden Radio 901|Ravi Street Band|Studio 1|Pop|2012|305|250|1
+902|Love Song 902|Meher Latif|Studio 2|Rock|2015|318|267|2
+903|Soft Radio 903|Atlas Qawwal|Studio 3|Jazz|2018|331|284|3
+904|Wild Radio 904|Neon Lahore|Studio 4|Classical|2021|344|301|4
+905|Northern Radio 905|Desert Radio|Studio 5|Lo-fi|2024|357|318|5
+906|Empty Radio 906|Pearl and Pine|Studio 1|Hip-Hop|1981|130|335|1
+907|Crimson Radio 907|Omar Farid|Studio 2|Folk|1984|143|2|2
+908|Little Radio 908|Sitar Circuit|Studio 3|Electronic|1987|156|19|3
+909|Blue Radio 909|Yellow Cab Poets|Studio 4|Qawwali|1990|169|36|4
+910|Distant Radio 910|Mina Dar|Studio 5|Ghazal|1993|182|53|5
+911|Warm Radio 911|Copper Lions|Studio 1|Punjabi Pop|1996|195|70|1
+912|Fading Radio 912|Highrise Hymns|Studio 2|Indie|1999|208|87|2
+913|Midnight Mirror 913|Aabir and the North|Studio 3|Pop|2002|221|104|3
+914|Golden Mirror 914|Noor Echo|Studio 4|Rock|2005|234|121|4
+915|Quiet Mirror 915|Lahore Lights|Studio 5|Jazz|2008|247|138|5
+916|River Mirror 916|Indus Valley|Studio 1|Classical|2011|260|155|1
+917|Paper Mirror 917|Maya Rehman|Studio 2|Lo-fi|2014|273|172|2
+918|Silver Mirror 918|The Blue Minar|Studio 3|Hip-Hop|2017|286|189|3
+919|Love Song 919|Sarmad Saeed|Studio 4|Folk|2020|299|206|4
+920|Open Mirror 920|Hania Waves|Studio 5|Electronic|2023|312|223|5
+921|Winter Mirror 921|Karachi Night Bus|Studio 1|Qawwali|1980|325|240|1
+922|Neon Mirror 922|Folk of Margalla|Studio 2|Ghazal|1983|338|257|2
+923|Slow Mirror 923|Zephyr Khan|Studio 3|Punjabi Pop|1986|351|274|3
+924|Bright Mirror 924|Amber Jazz Trio|Studio 4|Indie|1989|364|291|4
+925|Hidden Mirror 925|Ravi Street Band|Studio 5|Pop|1992|137|308|5
+926|Last Mirror 926|Meher Latif|Studio 1|Rock|1995|150|325|1
+927|Soft Mirror 927|Atlas Qawwal|Studio 2|Jazz|1998|163|342|2
+928|Wild Mirror 928|Neon Lahore|Studio 3|Classical|2001|176|9|3
+929|Northern Mirror 929|Desert Radio|Studio 4|Lo-fi|2004|189|26|4
+930|Empty Mirror 930|Pearl and Pine|Studio 5|Hip-Hop|2007|202|43|5
+931|Crimson Mirror 931|Omar Farid|Studio 1|Folk|2010|215|60|1
+932|Little Mirror 932|Sitar Circuit|Studio 2|Electronic|2013|228|77|2
+933|Blue Mirror 933|Yellow Cab Poets|Studio 3|Qawwali|2016|241|94|3
+934|Distant Mirror 934|Mina Dar|Studio 4|Ghazal|2019|254|111|4
+935|Warm Mirror 935|Copper Lions|Studio 5|Punjabi Pop|2022|267|128|5
+936|Love Song 936|Highrise Hymns|Studio 1|Indie|2025|280|145|1
+937|Midnight Temple 937|Aabir and the North|Studio 2|Pop|1982|293|162|2
+938|Golden Temple 938|Noor Echo|Studio 3|Rock|1985|306|179|3
+939|Quiet Temple 939|Lahore Lights|Studio 4|Jazz|1988|319|196|4
+940|River Temple 940|Indus Valley|Studio 5|Classical|1991|332|213|5
+941|Paper Temple 941|Maya Rehman|Studio 1|Lo-fi|1994|345|230|1
+942|Silver Temple 942|The Blue Minar|Studio 2|Hip-Hop|1997|358|247|2
+943|Lost Temple 943|Sarmad Saeed|Studio 3|Folk|2000|131|264|3
+944|Open Temple 944|Hania Waves|Studio 4|Electronic|2003|144|281|4
+945|Winter Temple 945|Karachi Night Bus|Studio 5|Qawwali|2006|157|298|5
+946|Neon Temple 946|Folk of Margalla|Studio 1|Ghazal|2009|170|315|1
+947|Slow Temple 947|Zephyr Khan|Studio 2|Punjabi Pop|2012|183|332|2
+948|Bright Temple 948|Amber Jazz Trio|Studio 3|Indie|2015|196|349|3
+949|Hidden Temple 949|Ravi Street Band|Studio 4|Pop|2018|209|16|4
+950|Last Temple 950|Meher Latif|Studio 5|Rock|2021|222|33|5
+951|Soft Temple 951|Atlas Qawwal|Studio 1|Jazz|2024|235|50|1
+952|Wild Temple 952|Neon Lahore|Studio 2|Classical|1981|248|67|2
+953|Love Song 953|Desert Radio|Studio 3|Lo-fi|1984|261|84|3
+954|Empty Temple 954|Pearl and Pine|Studio 4|Hip-Hop|1987|274|101|4
+955|Crimson Temple 955|Omar Farid|Studio 5|Folk|1990|287|118|5
+956|Little Temple 956|Sitar Circuit|Studio 1|Electronic|1993|300|135|1
+957|Blue Temple 957|Yellow Cab Poets|Studio 2|Qawwali|1996|313|152|2
+958|Distant Temple 958|Mina Dar|Studio 3|Ghazal|1999|326|169|3
+959|Warm Temple 959|Copper Lions|Studio 4|Punjabi Pop|2002|339|186|4
+960|Fading Temple 960|Highrise Hymns|Studio 5|Indie|2005|352|203|5
+961|Midnight Dream 961|Aabir and the North|Studio 1|Pop|2008|125|220|1
+962|Golden Dream 962|Noor Echo|Studio 2|Rock|2011|138|237|2
+963|Quiet Dream 963|Lahore Lights|Studio 3|Jazz|2014|151|254|3
+964|River Dream 964|Indus Valley|Studio 4|Classical|2017|164|271|4
+965|Paper Dream 965|Maya Rehman|Studio 5|Lo-fi|2020|177|288|5
+966|Silver Dream 966|The Blue Minar|Studio 1|Hip-Hop|2023|190|305|1
+967|Lost Dream 967|Sarmad Saeed|Studio 2|Folk|1980|203|322|2
+968|Open Dream 968|Hania Waves|Studio 3|Electronic|1983|216|339|3
+969|Winter Dream 969|Karachi Night Bus|Studio 4|Qawwali|1986|229|6|4
+970|Love Song 970|Folk of Margalla|Studio 5|Ghazal|1989|242|23|5
+971|Slow Dream 971|Zephyr Khan|Studio 1|Punjabi Pop|1992|255|40|1
+972|Bright Dream 972|Amber Jazz Trio|Studio 2|Indie|1995|268|57|2
+973|Hidden Dream 973|Ravi Street Band|Studio 3|Pop|1998|281|74|3
+974|Last Dream 974|Meher Latif|Studio 4|Rock|2001|294|91|4
+975|Soft Dream 975|Atlas Qawwal|Studio 5|Jazz|2004|307|108|5
+976|Wild Dream 976|Neon Lahore|Studio 1|Classical|2007|320|125|1
+977|Northern Dream 977|Desert Radio|Studio 2|Lo-fi|2010|333|142|2
+978|Empty Dream 978|Pearl and Pine|Studio 3|Hip-Hop|2013|346|159|3
+979|Crimson Dream 979|Omar Farid|Studio 4|Folk|2016|359|176|4
+980|Little Dream 980|Sitar Circuit|Studio 5|Electronic|2019|132|193|5
+981|Blue Dream 981|Yellow Cab Poets|Studio 1|Qawwali|2022|145|210|1
+982|Distant Dream 982|Mina Dar|Studio 2|Ghazal|2025|158|227|2
+983|Warm Dream 983|Copper Lions|Studio 3|Punjabi Pop|1982|171|244|3
+984|Fading Dream 984|Highrise Hymns|Studio 4|Indie|1985|184|261|4
+985|Midnight Avenue 985|Aabir and the North|Studio 5|Pop|1988|197|278|5
+986|Golden Avenue 986|Noor Echo|Studio 1|Rock|1991|210|295|1
+987|Love Song 987|Lahore Lights|Studio 2|Jazz|1994|223|312|2
+988|River Avenue 988|Indus Valley|Studio 3|Classical|1997|236|329|3
+989|Paper Avenue 989|Maya Rehman|Studio 4|Lo-fi|2000|249|346|4
+990|Silver Avenue 990|The Blue Minar|Studio 5|Hip-Hop|2003|262|13|5
+991|Lost Avenue 991|Sarmad Saeed|Studio 1|Folk|2006|275|30|1
+992|Open Avenue 992|Hania Waves|Studio 2|Electronic|2009|288|47|2
+993|Winter Avenue 993|Karachi Night Bus|Studio 3|Qawwali|2012|301|64|3
+994|Neon Avenue 994|Folk of Margalla|Studio 4|Ghazal|2015|314|81|4
+995|Slow Avenue 995|Zephyr Khan|Studio 5|Punjabi Pop|2018|327|98|5
+996|Bright Avenue 996|Amber Jazz Trio|Studio 1|Indie|2021|340|115|1
+997|Hidden Avenue 997|Ravi Street Band|Studio 2|Pop|2024|353|132|2
+998|Last Avenue 998|Meher Latif|Studio 3|Rock|1981|126|149|3
+999|Soft Avenue 999|Atlas Qawwal|Studio 4|Jazz|1984|139|166|4
+1000|Wild Avenue 1000|Neon Lahore|Studio 5|Classical|1987|152|183|5
+1001|Northern Avenue 1001|Desert Radio|Studio 1|Lo-fi|1990|165|200|1
+1002|Empty Avenue 1002|Pearl and Pine|Studio 2|Hip-Hop|1993|178|217|2
+1003|Crimson Avenue 1003|Omar Farid|Studio 3|Folk|1996|191|234|3
+1004|Love Song 1004|Sitar Circuit|Studio 4|Electronic|1999|204|251|4
+1005|Blue Avenue 1005|Yellow Cab Poets|Studio 5|Qawwali|2002|217|268|5
+1006|Distant Avenue 1006|Mina Dar|Studio 1|Ghazal|2005|230|285|1
+1007|Warm Avenue 1007|Copper Lions|Studio 2|Punjabi Pop|2008|243|302|2
+1008|Fading Avenue 1008|Highrise Hymns|Studio 3|Indie|2011|256|319|3
+1009|Midnight Rain 1009|Aabir and the North|Studio 4|Pop|2014|269|336|4
+1010|Golden Rain 1010|Noor Echo|Studio 5|Rock|2017|282|3|5
+1011|Quiet Rain 1011|Lahore Lights|Studio 1|Jazz|2020|295|20|1
+1012|River Rain 1012|Indus Valley|Studio 2|Classical|2023|308|37|2
+1013|Paper Rain 1013|Maya Rehman|Studio 3|Lo-fi|1980|321|54|3
+1014|Silver Rain 1014|The Blue Minar|Studio 4|Hip-Hop|1983|334|71|4
+1015|Lost Rain 1015|Sarmad Saeed|Studio 5|Folk|1986|347|88|5
+1016|Open Rain 1016|Hania Waves|Studio 1|Electronic|1989|360|105|1
+1017|Winter Rain 1017|Karachi Night Bus|Studio 2|Qawwali|1992|133|122|2
+1018|Neon Rain 1018|Folk of Margalla|Studio 3|Ghazal|1995|146|139|3
+1019|Slow Rain 1019|Zephyr Khan|Studio 4|Punjabi Pop|1998|159|156|4
+1020|Bright Rain 1020|Amber Jazz Trio|Studio 5|Indie|2001|172|173|5
+1021|Love Song 1021|Ravi Street Band|Studio 1|Pop|2004|185|190|1
+1022|Last Rain 1022|Meher Latif|Studio 2|Rock|2007|198|207|2
+1023|Soft Rain 1023|Atlas Qawwal|Studio 3|Jazz|2010|211|224|3
+1024|Wild Rain 1024|Neon Lahore|Studio 4|Classical|2013|224|241|4
+1025|Northern Rain 1025|Desert Radio|Studio 5|Lo-fi|2016|237|258|5
+1026|Empty Rain 1026|Pearl and Pine|Studio 1|Hip-Hop|2019|250|275|1
+1027|Crimson Rain 1027|Omar Farid|Studio 2|Folk|2022|263|292|2
+1028|Little Rain 1028|Sitar Circuit|Studio 3|Electronic|2025|276|309|3
+1029|Blue Rain 1029|Yellow Cab Poets|Studio 4|Qawwali|1982|289|326|4
+1030|Distant Rain 1030|Mina Dar|Studio 5|Ghazal|1985|302|343|5
+1031|Warm Rain 1031|Copper Lions|Studio 1|Punjabi Pop|1988|315|10|1
+1032|Fading Rain 1032|Highrise Hymns|Studio 2|Indie|1991|328|27|2
+1033|Midnight Room 1033|Aabir and the North|Studio 3|Pop|1994|341|44|3
+1034|Golden Room 1034|Noor Echo|Studio 4|Rock|1997|354|61|4
+1035|Quiet Room 1035|Lahore Lights|Studio 5|Jazz|2000|127|78|5
+1036|River Room 1036|Indus Valley|Studio 1|Classical|2003|140|95|1
+1037|Paper Room 1037|Maya Rehman|Studio 2|Lo-fi|2006|153|112|2
+1038|Love Song 1038|The Blue Minar|Studio 3|Hip-Hop|2009|166|129|3
+1039|Lost Room 1039|Sarmad Saeed|Studio 4|Folk|2012|179|146|4
+1040|Open Room 1040|Hania Waves|Studio 5|Electronic|2015|192|163|5
+1041|Winter Room 1041|Karachi Night Bus|Studio 1|Qawwali|2018|205|180|1
+1042|Neon Room 1042|Folk of Margalla|Studio 2|Ghazal|2021|218|197|2
+1043|Slow Room 1043|Zephyr Khan|Studio 3|Punjabi Pop|2024|231|214|3
+1044|Bright Room 1044|Amber Jazz Trio|Studio 4|Indie|1981|244|231|4
+1045|Hidden Room 1045|Ravi Street Band|Studio 5|Pop|1984|257|248|5
+1046|Last Room 1046|Meher Latif|Studio 1|Rock|1987|270|265|1
+1047|Soft Room 1047|Atlas Qawwal|Studio 2|Jazz|1990|283|282|2
+1048|Wild Room 1048|Neon Lahore|Studio 3|Classical|1993|296|299|3
+1049|Northern Room 1049|Desert Radio|Studio 4|Lo-fi|1996|309|316|4
+1050|Empty Room 1050|Pearl and Pine|Studio 5|Hip-Hop|1999|322|333|5
+1051|Crimson Room 1051|Omar Farid|Studio 1|Folk|2002|335|0|1
+1052|Little Room 1052|Sitar Circuit|Studio 2|Electronic|2005|348|17|2
+1053|Blue Room 1053|Yellow Cab Poets|Studio 3|Qawwali|2008|361|34|3
+1054|Distant Room 1054|Mina Dar|Studio 4|Ghazal|2011|134|51|4
+1055|Love Song 1055|Copper Lions|Studio 5|Punjabi Pop|2014|147|68|5
+1056|Fading Room 1056|Highrise Hymns|Studio 1|Indie|2017|160|85|1
+1057|Midnight Highway 1057|Aabir and the North|Studio 2|Pop|2020|173|102|2
+1058|Golden Highway 1058|Noor Echo|Studio 3|Rock|2023|186|119|3
+1059|Quiet Highway 1059|Lahore Lights|Studio 4|Jazz|1980|199|136|4
+1060|River Highway 1060|Indus Valley|Studio 5|Classical|1983|212|153|5
+1061|Paper Highway 1061|Maya Rehman|Studio 1|Lo-fi|1986|225|170|1
+1062|Silver Highway 1062|The Blue Minar|Studio 2|Hip-Hop|1989|238|187|2
+1063|Lost Highway 1063|Sarmad Saeed|Studio 3|Folk|1992|251|204|3
+1064|Open Highway 1064|Hania Waves|Studio 4|Electronic|1995|264|221|4
+1065|Winter Highway 1065|Karachi Night Bus|Studio 5|Qawwali|1998|277|238|5
+1066|Neon Highway 1066|Folk of Margalla|Studio 1|Ghazal|2001|290|255|1
+1067|Slow Highway 1067|Zephyr Khan|Studio 2|Punjabi Pop|2004|303|272|2
+1068|Bright Highway 1068|Amber Jazz Trio|Studio 3|Indie|2007|316|289|3
+1069|Hidden Highway 1069|Ravi Street Band|Studio 4|Pop|2010|329|306|4
+1070|Last Highway 1070|Meher Latif|Studio 5|Rock|2013|342|323|5
+1071|Soft Highway 1071|Atlas Qawwal|Studio 1|Jazz|2016|355|340|1
+1072|Love Song 1072|Neon Lahore|Studio 2|Classical|2019|128|7|2
+1073|Northern Highway 1073|Desert Radio|Studio 3|Lo-fi|2022|141|24|3
+1074|Empty Highway 1074|Pearl and Pine|Studio 4|Hip-Hop|2025|154|41|4
+1075|Crimson Highway 1075|Omar Farid|Studio 5|Folk|1982|167|58|5
+1076|Little Highway 1076|Sitar Circuit|Studio 1|Electronic|1985|180|75|1
+1077|Blue Highway 1077|Yellow Cab Poets|Studio 2|Qawwali|1988|193|92|2
+1078|Distant Highway 1078|Mina Dar|Studio 3|Ghazal|1991|206|109|3
+1079|Warm Highway 1079|Copper Lions|Studio 4|Punjabi Pop|1994|219|126|4
+1080|Fading Highway 1080|Highrise Hymns|Studio 5|Indie|1997|232|143|5
+1081|Midnight Letter 1081|Aabir and the North|Studio 1|Pop|2000|245|160|1
+1082|Golden Letter 1082|Noor Echo|Studio 2|Rock|2003|258|177|2
+1083|Quiet Letter 1083|Lahore Lights|Studio 3|Jazz|2006|271|194|3
+1084|River Letter 1084|Indus Valley|Studio 4|Classical|2009|284|211|4
+1085|Paper Letter 1085|Maya Rehman|Studio 5|Lo-fi|2012|297|228|5
+1086|Silver Letter 1086|The Blue Minar|Studio 1|Hip-Hop|2015|310|245|1
+1087|Lost Letter 1087|Sarmad Saeed|Studio 2|Folk|2018|323|262|2
+1088|Open Letter 1088|Hania Waves|Studio 3|Electronic|2021|336|279|3
+1089|Love Song 1089|Karachi Night Bus|Studio 4|Qawwali|2024|349|296|4
+1090|Neon Letter 1090|Folk of Margalla|Studio 5|Ghazal|1981|362|313|5
+1091|Slow Letter 1091|Zephyr Khan|Studio 1|Punjabi Pop|1984|135|330|1
+1092|Bright Letter 1092|Amber Jazz Trio|Studio 2|Indie|1987|148|347|2
+1093|Hidden Letter 1093|Ravi Street Band|Studio 3|Pop|1990|161|14|3
+1094|Last Letter 1094|Meher Latif|Studio 4|Rock|1993|174|31|4
+1095|Soft Letter 1095|Atlas Qawwal|Studio 5|Jazz|1996|187|48|5
+1096|Wild Letter 1096|Neon Lahore|Studio 1|Classical|1999|200|65|1
+1097|Northern Letter 1097|Desert Radio|Studio 2|Lo-fi|2002|213|82|2
+1098|Empty Letter 1098|Pearl and Pine|Studio 3|Hip-Hop|2005|226|99|3
+1099|Crimson Letter 1099|Omar Farid|Studio 4|Folk|2008|239|116|4
+1100|Little Letter 1100|Sitar Circuit|Studio 5|Electronic|2011|252|133|5
+1101|Blue Letter 1101|Yellow Cab Poets|Studio 1|Qawwali|2014|265|150|1
+1102|Distant Letter 1102|Mina Dar|Studio 2|Ghazal|2017|278|167|2
+1103|Warm Letter 1103|Copper Lions|Studio 3|Punjabi Pop|2020|291|184|3
+1104|Fading Letter 1104|Highrise Hymns|Studio 4|Indie|2023|304|201|4
+1105|Midnight Garden 1105|Aabir and the North|Studio 5|Pop|1980|317|218|5
+1106|Love Song 1106|Noor Echo|Studio 1|Rock|1983|330|235|1
+1107|Quiet Garden 1107|Lahore Lights|Studio 2|Jazz|1986|343|252|2
+1108|River Garden 1108|Indus Valley|Studio 3|Classical|1989|356|269|3
+1109|Paper Garden 1109|Maya Rehman|Studio 4|Lo-fi|1992|129|286|4
+1110|Silver Garden 1110|The Blue Minar|Studio 5|Hip-Hop|1995|142|303|5
+1111|Lost Garden 1111|Sarmad Saeed|Studio 1|Folk|1998|155|320|1
+1112|Open Garden 1112|Hania Waves|Studio 2|Electronic|2001|168|337|2
+1113|Winter Garden 1113|Karachi Night Bus|Studio 3|Qawwali|2004|181|4|3
+1114|Neon Garden 1114|Folk of Margalla|Studio 4|Ghazal|2007|194|21|4
+1115|Slow Garden 1115|Zephyr Khan|Studio 5|Punjabi Pop|2010|207|38|5
+1116|Bright Garden 1116|Amber Jazz Trio|Studio 1|Indie|2013|220|55|1
+1117|Hidden Garden 1117|Ravi Street Band|Studio 2|Pop|2016|233|72|2
+1118|Last Garden 1118|Meher Latif|Studio 3|Rock|2019|246|89|3
+1119|Soft Garden 1119|Atlas Qawwal|Studio 4|Jazz|2022|259|106|4
+1120|Wild Garden 1120|Neon Lahore|Studio 5|Classical|2025|272|123|5
+1121|Northern Garden 1121|Desert Radio|Studio 1|Lo-fi|1982|285|140|1
+1122|Empty Garden 1122|Pearl and Pine|Studio 2|Hip-Hop|1985|298|157|2
+1123|Love Song 1123|Omar Farid|Studio 3|Folk|1988|311|174|3
+1124|Little Garden 1124|Sitar Circuit|Studio 4|Electronic|1991|324|191|4
+1125|Blue Garden 1125|Yellow Cab Poets|Studio 5|Qawwali|1994|337|208|5
+1126|Distant Garden 1126|Mina Dar|Studio 1|Ghazal|1997|350|225|1
+1127|Warm Garden 1127|Copper Lions|Studio 2|Punjabi Pop|2000|363|242|2
+1128|Fading Garden 1128|Highrise Hymns|Studio 3|Indie|2003|136|259|3
+1129|Midnight Station 1129|Aabir and the North|Studio 4|Pop|2006|149|276|4
+1130|Golden Station 1130|Noor Echo|Studio 5|Rock|2009|162|293|5
+1131|Quiet Station 1131|Lahore Lights|Studio 1|Jazz|2012|175|310|1
+1132|River Station 1132|Indus Valley|Studio 2|Classical|2015|188|327|2
+1133|Paper Station 1133|Maya Rehman|Studio 3|Lo-fi|2018|201|344|3
+1134|Silver Station 1134|The Blue Minar|Studio 4|Hip-Hop|2021|214|11|4
+1135|Lost Station 1135|Sarmad Saeed|Studio 5|Folk|2024|227|28|5
+1136|Open Station 1136|Hania Waves|Studio 1|Electronic|1981|240|45|1
+1137|Winter Station 1137|Karachi Night Bus|Studio 2|Qawwali|1984|253|62|2
+1138|Neon Station 1138|Folk of Margalla|Studio 3|Ghazal|1987|266|79|3
+1139|Slow Station 1139|Zephyr Khan|Studio 4|Punjabi Pop|1990|279|96|4
+1140|Love Song 1140|Amber Jazz Trio|Studio 5|Indie|1993|292|113|5
+1141|Hidden Station 1141|Ravi Street Band|Studio 1|Pop|1996|305|130|1
+1142|Last Station 1142|Meher Latif|Studio 2|Rock|1999|318|147|2
+1143|Soft Station 1143|Atlas Qawwal|Studio 3|Jazz|2002|331|164|3
+1144|Wild Station 1144|Neon Lahore|Studio 4|Classical|2005|344|181|4
+1145|Northern Station 1145|Desert Radio|Studio 5|Lo-fi|2008|357|198|5
+1146|Empty Station 1146|Pearl and Pine|Studio 1|Hip-Hop|2011|130|215|1
+1147|Crimson Station 1147|Omar Farid|Studio 2|Folk|2014|143|232|2
+1148|Little Station 1148|Sitar Circuit|Studio 3|Electronic|2017|156|249|3
+1149|Blue Station 1149|Yellow Cab Poets|Studio 4|Qawwali|2020|169|266|4
+1150|Distant Station 1150|Mina Dar|Studio 5|Ghazal|2023|182|283|5
+1151|Warm Station 1151|Copper Lions|Studio 1|Punjabi Pop|1980|195|300|1
+1152|Fading Station 1152|Highrise Hymns|Studio 2|Indie|1983|208|317|2
+1153|Midnight Window 1153|Aabir and the North|Studio 3|Pop|1986|221|334|3
+1154|Golden Window 1154|Noor Echo|Studio 4|Rock|1989|234|1|4
+1155|Quiet Window 1155|Lahore Lights|Studio 5|Jazz|1992|247|18|5
+1156|River Window 1156|Indus Valley|Studio 1|Classical|1995|260|35|1
+1157|Love Song 1157|Maya Rehman|Studio 2|Lo-fi|1998|273|52|2
+1158|Silver Window 1158|The Blue Minar|Studio 3|Hip-Hop|2001|286|69|3
+1159|Lost Window 1159|Sarmad Saeed|Studio 4|Folk|2004|299|86|4
+1160|Open Window 1160|Hania Waves|Studio 5|Electronic|2007|312|103|5
+1161|Winter Window 1161|Karachi Night Bus|Studio 1|Qawwali|2010|325|120|1
+1162|Neon Window 1162|Folk of Margalla|Studio 2|Ghazal|2013|338|137|2
+1163|Slow Window 1163|Zephyr Khan|Studio 3|Punjabi Pop|2016|351|154|3
+1164|Bright Window 1164|Amber Jazz Trio|Studio 4|Indie|2019|364|171|4
+1165|Hidden Window 1165|Ravi Street Band|Studio 5|Pop|2022|137|188|5
+1166|Last Window 1166|Meher Latif|Studio 1|Rock|2025|150|205|1
+1167|Soft Window 1167|Atlas Qawwal|Studio 2|Jazz|1982|163|222|2
+1168|Wild Window 1168|Neon Lahore|Studio 3|Classical|1985|176|239|3
+1169|Northern Window 1169|Desert Radio|Studio 4|Lo-fi|1988|189|256|4
+1170|Empty Window 1170|Pearl and Pine|Studio 5|Hip-Hop|1991|202|273|5
+1171|Crimson Window 1171|Omar Farid|Studio 1|Folk|1994|215|290|1
+1172|Little Window 1172|Sitar Circuit|Studio 2|Electronic|1997|228|307|2
+1173|Blue Window 1173|Yellow Cab Poets|Studio 3|Qawwali|2000|241|324|3
+1174|Love Song 1174|Mina Dar|Studio 4|Ghazal|2003|254|341|4
+1175|Warm Window 1175|Copper Lions|Studio 5|Punjabi Pop|2006|267|8|5
+1176|Fading Window 1176|Highrise Hymns|Studio 1|Indie|2009|280|25|1
+1177|Midnight Monsoon 1177|Aabir and the North|Studio 2|Pop|2012|293|42|2
+1178|Golden Monsoon 1178|Noor Echo|Studio 3|Rock|2015|306|59|3
+1179|Quiet Monsoon 1179|Lahore Lights|Studio 4|Jazz|2018|319|76|4
+1180|River Monsoon 1180|Indus Valley|Studio 5|Classical|2021|332|93|5
+1181|Paper Monsoon 1181|Maya Rehman|Studio 1|Lo-fi|2024|345|110|1
+1182|Silver Monsoon 1182|The Blue Minar|Studio 2|Hip-Hop|1981|358|127|2
+1183|Lost Monsoon 1183|Sarmad Saeed|Studio 3|Folk|1984|131|144|3
+1184|Open Monsoon 1184|Hania Waves|Studio 4|Electronic|1987|144|161|4
+1185|Winter Monsoon 1185|Karachi Night Bus|Studio 5|Qawwali|1990|157|178|5
+1186|Neon Monsoon 1186|Folk of Margalla|Studio 1|Ghazal|1993|170|195|1
+1187|Slow Monsoon 1187|Zephyr Khan|Studio 2|Punjabi Pop|1996|183|212|2
+1188|Bright Monsoon 1188|Amber Jazz Trio|Studio 3|Indie|1999|196|229|3
+1189|Hidden Monsoon 1189|Ravi Street Band|Studio 4|Pop|2002|209|246|4
+1190|Last Monsoon 1190|Meher Latif|Studio 5|Rock|2005|222|263|5
+1191|Love Song 1191|Atlas Qawwal|Studio 1|Jazz|2008|235|280|1
+1192|Wild Monsoon 1192|Neon Lahore|Studio 2|Classical|2011|248|297|2
+1193|Northern Monsoon 1193|Desert Radio|Studio 3|Lo-fi|2014|261|314|3
+1194|Empty Monsoon 1194|Pearl and Pine|Studio 4|Hip-Hop|2017|274|331|4
+1195|Crimson Monsoon 1195|Omar Farid|Studio 5|Folk|2020|287|348|5
+1196|Little Monsoon 1196|Sitar Circuit|Studio 1|Electronic|2023|300|15|1
+1197|Blue Monsoon 1197|Yellow Cab Poets|Studio 2|Qawwali|1980|313|32|2
+1198|Distant Monsoon 1198|Mina Dar|Studio 3|Ghazal|1983|326|49|3
+1199|Warm Monsoon 1199|Copper Lions|Studio 4|Punjabi Pop|1986|339|66|4
+1200|Fading Monsoon 1200|Highrise Hymns|Studio 5|Indie|1989|352|83|5
